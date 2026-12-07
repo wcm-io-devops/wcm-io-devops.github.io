@@ -686,7 +686,7 @@ public final class AllPackageBuilder {
 
   private ZipArchiveEntry newZipEntry(ZipArchiveEntry in) {
 <span class="fc" id="L688">    ZipArchiveEntry out = new ZipArchiveEntry(in.getName());</span>
-<span class="fc bfc" id="L689" title="All 4 branches covered.">    if (buildOutputTimestamp != null &amp;&amp; buildOutputTimestamp.isValid()) {</span>
+<span class="pc bpc" id="L689" title="1 of 4 branches missed.">    if (buildOutputTimestamp != null &amp;&amp; buildOutputTimestamp.isValid()) {</span>
 <span class="fc" id="L690">      out.setLastModifiedTime(buildOutputTimestamp.toFileTime());</span>
     }
 <span class="pc bpc" id="L692" title="1 of 2 branches missed.">    else if (in.getLastModifiedTime() != null) {</span>
