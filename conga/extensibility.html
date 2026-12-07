@@ -7,28 +7,28 @@
 
   <head>
     <meta charset="UTF-8" />
-    <title>CONGA - Extensibility model | CONGA</title>
+    <title>CONGA - Extensibility model – CONGA</title>
 
     <link rel="shortcut icon" href="https://wcm.io/images/favicon.ico">
     <link rel="apple-touch-icon" href="https://wcm.io/images/favicon-152.png">
 
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta name="description" content="wcm.io DevOps - Tools for Configuration Management and Deployment" />
+    <meta name="description" content="${brandName}" />
     <meta http-equiv="content-language" content="en" />
 
-    <link href="https://devops.wcm.io/css/bootstrap.min.css" rel="stylesheet" />
-    <link href="https://devops.wcm.io/css/docs.css" rel="stylesheet" />
-    <link href="https://devops.wcm.io/css/reflow-skin.css" rel="stylesheet" />
-    <link href="https://devops.wcm.io/css/highlightjs-style-github.min.css" rel="stylesheet" />
+    <link href="./css/bootstrap.min.css" rel="stylesheet" />
+    <link href="./css/docs.css" rel="stylesheet" />
+    <link href="./css/reflow-skin.css" rel="stylesheet" />
+    <link href="./css/highlightjs-style-github.min.css" rel="stylesheet" />
 
-    <link href="https://devops.wcm.io/css/lightbox.css" rel="stylesheet" />
+    <link href="./css/lightbox.css" rel="stylesheet" />
 
-    <link href="https://devops.wcm.io/css/site.css" rel="stylesheet" />
-    <link href="https://devops.wcm.io/css/print.css" rel="stylesheet" media="print" />
+    <link href="./css/site.css" rel="stylesheet" />
+    <link href="./css/print.css" rel="stylesheet" media="print" />
 
   </head>
 
-  <body class="page-extensibility project-io.wcm.devops.conga.root" data-spy="scroll" data-offset="60" data-target="#toc-scroll-target" id="body">
+  <body class="page-$config.fileId project-$config.projectId" data-spy="scroll" data-offset="60" data-target="#toc-scroll-target" id="body">
 
     <div class="navbar navbar-fixed-top">
       <div class="navbar-inner">
@@ -38,24 +38,58 @@
             <span class="icon-bar"></span>
             <span class="icon-bar"></span>
           </a>
-          <a class="brand" href="..">wcm.io DevOps</a>
           <div class="nav-collapse collapse" id="top-nav-collapse">
             <ul class="nav pull-right">
-              <li ><a href="http://github.com/wcm-io-devops" title="GitHub project" class="externalLink">GitHub project</a></li>
-              <li class="dropdown">
-                <a href="#" class="dropdown-toggle" data-toggle="dropdown">Categories <b class="caret"></b></a>
+              <li class="active"><a title="GitHub project">GitHub project</a></li>
+              <li class="dropdown active">
+                <a href="#" class="dropdown-toggle" data-toggle="dropdown">Main <b class="caret"></b></a>
                 <ul class="dropdown-menu">
-                  <li ><a href="./" title="CONGA - CONfiguration GenerAtor">CONGA - CONfiguration GenerAtor</a></li>
+                  <li class="active"><a title="Home">Home</a></li>
+                  <li class="active"><a title="Platforms">Platforms</a></li>
+                  <li class="active"><a title="Maven Repositories">Maven Repositories</a></li>
+                  <li class="active"><a title="GitHub project">GitHub project</a></li>
+                  <li class="active"><a title="Subprojects">Subprojects</a></li>
+                  <li class="active"><a title="License">License</a></li>
+                  <li class="active"><a title="Commercial Support">Commercial Support</a></li>
+                  <li class="active"><a title="Imprint">Imprint</a></li>
+                  <li class="active"><a title="Privacy Policy">Privacy Policy</a></li>
                 </ul>
               </li>
-              <li class="dropdown">
+              <li class="dropdown active">
+                <a href="#" class="dropdown-toggle" data-toggle="dropdown">Categories <b class="caret"></b></a>
+                <ul class="dropdown-menu">
+                  <li class="active"><a title="CONGA - CONfiguration GenerAtor">CONGA - CONfiguration GenerAtor</a></li>
+                </ul>
+              </li>
+              <li class="dropdown active">
                 <a href="#" class="dropdown-toggle" data-toggle="dropdown">Contribute <b class="caret"></b></a>
                 <ul class="dropdown-menu">
-                  <li ><a href="https://wcm.io/contribute.html" title="Contribute" class="externalLink">Contribute</a></li>
-                  <li ><a href="https://github.com/wcm-io-devops" title="Issues" class="externalLink">Issues</a></li>
-                  <li ><a href="https://wcm-io.atlassian.net/wiki/" title="Wiki" class="externalLink">Wiki</a></li>
-                  <li ><a href="https://wcm.io/mailing-lists.html" title="Mailing Lists" class="externalLink">Mailing Lists</a></li>
-                  <li ><a href="http://github.com/wcm-io-devops" title="Fork on GitHub" class="externalLink">Fork on GitHub</a></li>
+                  <li class="active"><a title="Contribute">Contribute</a></li>
+                  <li class="active"><a title="Issues">Issues</a></li>
+                  <li class="active"><a title="Wiki">Wiki</a></li>
+                  <li class="active"><a title="Mailing Lists">Mailing Lists</a></li>
+                  <li class="active"><a title="Fork on GitHub">Fork on GitHub</a></li>
+                </ul>
+              </li>
+              <li class="dropdown active">
+                <a href="#" class="dropdown-toggle" data-toggle="dropdown">Maven documentation <b class="caret"></b></a>
+                <ul class="dropdown-menu">
+                  <li class="dropdown-submenu active">
+                    <a title="Project Information">Project Information</a>
+                    <ul class="dropdown-menu">
+                      <li class="active"><a title="About">About</a></li>
+                      <li class="active"><a title="Dependencies">Dependencies</a></li>
+                      <li class="active"><a title="Source Code Management">Source Code Management</a></li>
+                      <li class="active"><a title="Licenses">Licenses</a></li>
+                      <li class="active"><a title="Summary">Summary</a></li>
+                    </ul>
+                  </li>
+                  <li class="dropdown-submenu active">
+                    <a title="Project Reports">Project Reports</a>
+                    <ul class="dropdown-menu">
+                      <li class="active"><a title="Changes">Changes</a></li>
+                    </ul>
+                  </li>
                 </ul>
               </li>
             </ul>
@@ -74,8 +108,7 @@
     <div class="row" id="banner">
       <div class="span12">
         <div class="pull-left">
-          <a href="../" id="bannerLeft"><h1><img src='https://wcm.io/images/favicon-16@3x.png'/> wcm.io DevOps</h1></a>
-          <p class="lead">Tools for Configuration Management and Deployment</p>
+          <a href="" id="bannerLeft"><h1><img src='https://wcm.io/images/favicon-16@3x.png'/> wcm.io DevOps</h1></a>
         </div>
         <div class="pull-right">
           <div id="bannerRight"><h1><image src='https://devops.wcm.io/conga/images/conga.png' style='height:120px'/></h1></div>
@@ -85,9 +118,9 @@
   </div>
     <div>
       <ul class="breadcrumb">
-        <li><a href="../" title="wcm.io DevOps">wcm.io DevOps</a></li>
+        <li><a title="wcm.io DevOps">wcm.io DevOps</a></li>
         <li class="divider">/</li>
-        <li><a href="index.html" title="CONGA">CONGA</a></li>
+        <li><a title="CONGA">CONGA</a></li>
         <li class="divider">/</li>
         <li>CONGA - Extensibility model</li>
       </ul>
@@ -96,262 +129,9 @@
 
   <div class="main-body">
   <div class="row">
-    <div class="span8">
+    <div class="span12">
       <div class="body-content">
-<section>
- <section>
-  <a id="CONGA_-_Extensibility_model"></a>
-  <div class="page-header">
-   <h2 id="conga_-_extensibility_model">CONGA - Extensibility model</h2>
-  </div>
-  <p>CONGA utilizes a flexible plugin-based architecture. A good part of the features shipped with CONGA itself is implemented using plugins bundles with it.</p>
-  <p>For the plugin architecture the Java ServiceLoader concept is used. See the Oracle tutorial <a href="https://docs.oracle.com/javase/tutorial/ext/basics/spi.html" class="externalLink">Creating Extensible Applications</a> for details.</p>
-  <section>
-   <a id="CONGA_SPI"></a>
-   <h3 id="conga_spi">CONGA SPI</h3>
-   <p>CONGA allows to provider custom plugins that are applied on generated files:</p>
-   <ul>
-    <li><strong>File Header Plugin</strong>: Plugin is used to add a CONGA file header to all generated files. The plugin controls at which position and with which comment syntax the headers are inserted. *)</li>
-    <li><strong>Validator Plugin</strong>: Plugin validates files after generation to ensure they are syntactically correct. *)</li>
-    <li><strong>Handlebars Escaping Strategy Plugin</strong>: Plugin allows to define escaping rules for special chars. *)</li>
-    <li><strong>Post Processor Plugin</strong>: Plugin that operations on a generated file, e.g. to convert it to a binary file.</li>
-   </ul>
-   <p>*) These plugins detect files with certain extensions, and are executed automatically on them.</p>
-   <p>Other plugins:</p>
-   <ul>
-    <li><strong>Multiply Plugin</strong>: Plugin controls the generation of multiple files from a single file definition.</li>
-    <li><strong>Value Provider Plugin</strong>: Allows to provide values form external sources, which can be referenced like variables</li>
-    <li><strong>Value Encryption Plugin</strong>: Encrypts a sensitive configuration parameter value e.g. for YAML model file export.</li>
-    <li><strong>Node Model Export Plugin</strong>: Allows to export “model data” (expanded configurations, list of generated files and tenants) from CONGA to a file which can be picked up by infrastructure automation tools.</li>
-    <li><strong>URL File Plugin</strong>: Allows to copy or download files from external sources identified via “URL prefixes”.</li>
-    <li><strong>Handlebars Helper Plugin</strong>: Plugin allows to register your own Handlebar helper to define custom handlebar expression usable in the CONGA templates.</li>
-    <li><strong>YAML Represent Plugin</strong>: Allows to customize the YAML file generation by adding custom represent implementations e.g. for encrypted values.</li>
-    <li><strong>YAML Constructor Plugin</strong>: Allows to customize the constructor for parsing YAML files.</li>
-   </ul>
-   <p>See API documentation for the detailed plugin interfaces:</p>
-   <ul>
-    <li><a href="generator/apidocs/io/wcm/devops/conga/generator/spi/package-summary.html">CONGA SPI</a></li>
-    <li><a href="generator/apidocs/io/wcm/devops/conga/generator/spi/handlebars/package-summary.html">CONGA SPI for Handlebars</a></li>
-   </ul>
-  </section>
-  <section>
-   <a id="Built-in_plugins"></a>
-   <h3 id="built-in_plugins">Built-in plugins</h3>
-   <section>
-    <a id="File_plugins"></a>
-    <h4 id="file_plugins">File plugins</h4>
-    <table class="bodyTable table table-striped table-hover">
-     <thead>
-      <tr class="a">
-       <th>Plugin name</th>
-       <th>File name(s)</th>
-       <th>File Header</th>
-       <th>Validator</th>
-       <th>Escaping</th>
-       <th>Post Processor</th>
-      </tr>
-     </thead>
-     <tbody>
-      <tr class="b">
-       <td><code>json</code></td>
-       <td>.json</td>
-       <td>X</td>
-       <td>X</td>
-       <td>X</td>
-       <td></td>
-      </tr>
-      <tr class="a">
-       <td><code>xml</code></td>
-       <td>.xml</td>
-       <td>X</td>
-       <td>X</td>
-       <td>X</td>
-       <td></td>
-      </tr>
-      <tr class="b">
-       <td><code>conf</code></td>
-       <td>.conf</td>
-       <td>X</td>
-       <td></td>
-       <td></td>
-       <td></td>
-      </tr>
-      <tr class="a">
-       <td><code>unixShellScript</code></td>
-       <td>.sh</td>
-       <td>X</td>
-       <td></td>
-       <td></td>
-       <td></td>
-      </tr>
-      <tr class="b">
-       <td><code>windowsShellScript</code></td>
-       <td>.bat, .cmd</td>
-       <td>X</td>
-       <td></td>
-       <td></td>
-       <td></td>
-      </tr>
-      <tr class="a">
-       <td><code>none</code></td>
-       <td></td>
-       <td>X</td>
-       <td>X</td>
-       <td>X</td>
-       <td></td>
-      </tr>
-     </tbody>
-    </table>
-    <p>The <code>none</code> plugins allow to disable the default behavior based on the file extension.</p>
-   </section>
-   <section>
-    <a id="Multiply_plugins"></a>
-    <h4 id="multiply_plugins">Multiply plugins</h4>
-    <table class="bodyTable table table-striped table-hover">
-     <thead>
-      <tr class="a">
-       <th>Plugin name</th>
-       <th>Description</th>
-      </tr>
-     </thead>
-     <tbody>
-      <tr class="b">
-       <td><code>tenant</code></td>
-       <td>Allows to generate a file for each tenant defined in the environment.</td>
-      </tr>
-      <tr class="a">
-       <td><code>none</code></td>
-       <td>No multiply</td>
-      </tr>
-     </tbody>
-    </table>
-   </section>
-   <section>
-    <a id="Value_Provider_plugins"></a>
-    <h4 id="value_provider_plugins">Value Provider plugins</h4>
-    <table class="bodyTable table table-striped table-hover">
-     <thead>
-      <tr class="a">
-       <th>Plugin name</th>
-       <th>Description</th>
-      </tr>
-     </thead>
-     <tbody>
-      <tr class="b">
-       <td><code>system</code></td>
-       <td>Allows to reference Java system properties in variable definitions, e.g. <code>${system::mysystemparam}</code></td>
-      </tr>
-      <tr class="a">
-       <td><code>maven</code></td>
-       <td>Allows to reference Maven properties in variable definitions, e.g. <code>${maven::my.maven.param}</code></td>
-      </tr>
-     </tbody>
-    </table>
-   </section>
-   <section>
-    <a id="Export_plugins"></a>
-    <h4 id="export_plugins">Export plugins</h4>
-    <table class="bodyTable table table-striped table-hover">
-     <thead>
-      <tr class="a">
-       <th>Plugin name</th>
-       <th>Description</th>
-      </tr>
-     </thead>
-     <tbody>
-      <tr class="b">
-       <td><code>yaml</code></td>
-       <td>Dumps all “model data” (expanded configuration, list of generated files and tenants) from CONGA to “model.yaml” files for each node. This file can be picked up by infrastructure automation tools e.g. Ansible to execute the further deployment steps.</td>
-      </tr>
-      <tr class="a">
-       <td><code>none</code></td>
-       <td>No export</td>
-      </tr>
-     </tbody>
-    </table>
-   </section>
-   <section>
-    <a id="URL_File_plugins"></a>
-    <h4 id="url_file_plugins">URL File plugins</h4>
-    <table class="bodyTable table table-striped table-hover">
-     <thead>
-      <tr class="a">
-       <th>Plugin name</th>
-       <th>URL Prefix</th>
-       <th>Description</th>
-      </tr>
-     </thead>
-     <tbody>
-      <tr class="b">
-       <td><code>filesystem</code></td>
-       <td><code>file:</code>, <code>file-node:</code></td>
-       <td>Copy files from local filesystem (relative to maven project root / node root directory)</td>
-      </tr>
-      <tr class="a">
-       <td><code>classpath</code></td>
-       <td><code>classpath:</code></td>
-       <td>Copy files from classpath</td>
-      </tr>
-      <tr class="b">
-       <td><code>http</code></td>
-       <td><code>http://</code>, <code>https://</code></td>
-       <td>Download files from HTTP or HTTPS URLs</td>
-      </tr>
-      <tr class="a">
-       <td><code>maven</code></td>
-       <td><code>mvn:</code></td>
-       <td>Download files from Maven Artifact repository (only supported when CONGA runs inside Maven)</td>
-      </tr>
-     </tbody>
-    </table>
-   </section>
-   <section>
-    <a id="Other_plugins"></a>
-    <h4 id="other_plugins">Other plugins</h4>
-    <p>Handlebars Helper plugins: see <a href="handlebars-quickstart.html">Handlebars quickstart</a>.</p>
-    <p>Further plugins are provided by separate wcm.io DevOps projects, see <a href="index.html">index page</a>.</p>
-   </section>
-  </section>
-  <section>
-   <a id="Writing_your_own_CONGA_plugins"></a>
-   <h3 id="writing_your_own_conga_plugins">Writing your own CONGA plugins</h3>
-   <p>To write your own plugin:</p>
-   <ol style="list-style-type: decimal;">
-    <li>Create a new maven JAR file project</li>
-    <li>Create your plugin and let it implement one of the CONGA SPI Plugin interfaces</li>
-    <li>Create a ServiceLoader file at <code>META-INF/services/&lt;interface class name&gt;</code> and add your plugin class name</li>
-    <li>Add your JAR as plugin dependency to the CONGA maven plugin</li>
-   </ol>
-  </section>
- </section>
-</section>
-      </div>
-    </div>
-    <div class="span4">
-      <div id="toc-sidebar">
-        <div class="well">
-          <ul class="nav nav-list">
-            <li class="nav-header">Table of Contents</li>
-    <li class="dropdown"><a href="#conga_-_extensibility_model" title="CONGA - Extensibility model">CONGA - Extensibility model <b class="caret"></b></a>
-      <ul class="nav nav-list">
-    <li><a href="#conga_spi" title="CONGA SPI">CONGA SPI</a>
-    <li class="dropdown"><a href="#built-in_plugins" title="Built-in plugins">Built-in plugins <b class="caret"></b></a>
-      <ul class="nav nav-list">
-    <li><a href="#file_plugins" title="File plugins">File plugins</a>
-    <li><a href="#multiply_plugins" title="Multiply plugins">Multiply plugins</a>
-    <li><a href="#value_provider_plugins" title="Value Provider plugins">Value Provider plugins</a>
-    <li><a href="#export_plugins" title="Export plugins">Export plugins</a>
-    <li><a href="#url_file_plugins" title="URL File plugins">URL File plugins</a>
-    <li><a href="#other_plugins" title="Other plugins">Other plugins</a>
-        <li class="divider"></li>
-      </ul>
-    </li>
-    <li><a href="#writing_your_own_conga_plugins" title="Writing your own CONGA plugins">Writing your own CONGA plugins</a>
-        <li class="divider"></li>
-      </ul>
-    </li>
-          </ul>
-        </div>
+$bodyWithHeader
       </div>
     </div>
   </div>
@@ -364,79 +144,86 @@
   <footer class="well">
     <div class="container">
       <div class="row">
-        <div class="span2 bottom-nav">
+        <div class="span9 bottom-nav">
           <ul class="nav nav-list">
             <li class="nav-header">Main</li>
-            <li >
-              <a href="../" title="Home">Home</a>
+            <li class="active">
+              <a href="#" title="Home">Home</a>
             </li>
-            <li >
-              <a href="../platforms.html" title="Platforms">Platforms</a>
+            <li class="active">
+              <a href="#" title="Platforms">Platforms</a>
             </li>
-            <li >
-              <a href="../maven.html" title="Maven Repositories">Maven Repositories</a>
+            <li class="active">
+              <a href="#" title="Maven Repositories">Maven Repositories</a>
             </li>
-            <li >
-              <a href="http://github.com/wcm-io-devops" title="GitHub project" class="externalLink">GitHub project</a>
+            <li class="active">
+              <a href="#" title="GitHub project">GitHub project</a>
             </li>
-            <li >
-              <a href="https://wcm.io/subprojects.html" title="Subprojects" class="externalLink">Subprojects</a>
+            <li class="active">
+              <a href="#" title="Subprojects">Subprojects</a>
             </li>
-            <li >
-              <a href="http://www.apache.org/licenses/LICENSE-2.0.txt" title="License" class="externalLink">License</a>
+            <li class="active">
+              <a href="#" title="License">License</a>
             </li>
-            <li >
-              <a href="https://wcm.io/commercial-support.html" title="Commercial Support" class="externalLink">Commercial Support</a>
+            <li class="active">
+              <a href="#" title="Commercial Support">Commercial Support</a>
             </li>
-            <li >
-              <a href="https://diva-e.com/en/imprint/" title="Imprint" class="externalLink">Imprint</a>
+            <li class="active">
+              <a href="#" title="Imprint">Imprint</a>
             </li>
-            <li >
-              <a href="https://wcm.io/privacy.html" title="Privacy Policy" class="externalLink">Privacy Policy</a>
+            <li class="active">
+              <a href="#" title="Privacy Policy">Privacy Policy</a>
             </li>
-          </ul>
-        </div>
-        <div class="span2 bottom-nav">
-          <ul class="nav nav-list">
             <li class="nav-header">Categories</li>
-            <li >
-              <a href="./" title="CONGA - CONfiguration GenerAtor">CONGA - CONfiguration GenerAtor</a>
+            <li class="active">
+              <a href="#" title="CONGA - CONfiguration GenerAtor">CONGA - CONfiguration GenerAtor</a>
             </li>
-          </ul>
-        </div>
-        <div class="span2 bottom-nav">
-          <ul class="nav nav-list">
             <li class="nav-header">Contribute</li>
-            <li >
-              <a href="https://wcm.io/contribute.html" title="Contribute" class="externalLink">Contribute</a>
+            <li class="active">
+              <a href="#" title="Contribute">Contribute</a>
             </li>
-            <li >
-              <a href="https://github.com/wcm-io-devops" title="Issues" class="externalLink">Issues</a>
+            <li class="active">
+              <a href="#" title="Issues">Issues</a>
             </li>
-            <li >
-              <a href="https://wcm-io.atlassian.net/wiki/" title="Wiki" class="externalLink">Wiki</a>
+            <li class="active">
+              <a href="#" title="Wiki">Wiki</a>
             </li>
-            <li >
-              <a href="https://wcm.io/mailing-lists.html" title="Mailing Lists" class="externalLink">Mailing Lists</a>
+            <li class="active">
+              <a href="#" title="Mailing Lists">Mailing Lists</a>
             </li>
-            <li >
-              <a href="http://github.com/wcm-io-devops" title="Fork on GitHub" class="externalLink">Fork on GitHub</a>
+            <li class="active">
+              <a href="#" title="Fork on GitHub">Fork on GitHub</a>
             </li>
-          </ul>
-        </div>
-        <div class="span3 bottom-nav">
-          <ul class="nav nav-list">
             <li class="nav-header">Maven documentation</li>
-            <li >
-              <a href="project-info.html" title="Project Information">Project Information <i class="icon-chevron-right"></i></a>
+            <li class="active">
+              <a href="#" title="Project Information">Project Information <i class="icon-chevron-down"></i></a>
+              <ul class="nav nav-list">
+            <li class="active">
+              <a href="#" title="About">About</a>
             </li>
-            <li >
-              <a href="project-reports.html" title="Project Reports">Project Reports <i class="icon-chevron-right"></i></a>
+            <li class="active">
+              <a href="#" title="Dependencies">Dependencies</a>
+            </li>
+            <li class="active">
+              <a href="#" title="Source Code Management">Source Code Management</a>
+            </li>
+            <li class="active">
+              <a href="#" title="Licenses">Licenses</a>
+            </li>
+            <li class="active">
+              <a href="#" title="Summary">Summary</a>
+            </li>
+              </ul>
+            </li>
+            <li class="active">
+              <a href="#" title="Project Reports">Project Reports <i class="icon-chevron-down"></i></a>
+              <ul class="nav nav-list">
+            <li class="active">
+              <a href="#" title="Changes">Changes</a>
+            </li>
+              </ul>
             </li>
           </ul>
-        </div>
-        <div class="span3 bottom-description">
-          <blockquote>wcm.io DevOps is an Open Source project which provides tools for configuration management and deployment.</blockquote>
         </div>
       </div>
     </div>
@@ -447,23 +234,24 @@
       <div class="span12">
         <p class="pull-right"><a href="#body">Back to top</a></p>
         <p class="copyright">Copyright &copy;2015-2026 <a href="https://devops.wcm.io">wcm.io DevOps</a>. All Rights Reserved.</p>
-        <p class="version-date"><span class="projectVersion">Version: 1.20.3-SNAPSHOT. </span><span class="publishDate">Last Published: 2026-12-07. </span></p>
+        <p class="version-date"><span class="projectVersion">Version: 1.20.3-SNAPSHOT. </span><span class="publishDate">Last Published: 1980-02-01. </span></p>
+        <p><a href="https://github.com/andriusvelykis/reflow-maven-skin" title="Reflow Maven skin">Reflow Maven skin</a> by <a href="http://andrius.velykis.lt" target="_blank" title="Andrius Velykis">Andrius Velykis</a>.</p>
       </div>
     </div>
   </div>
 
   <!-- JavaScript
   ================================================== -->
-  <script src="https://devops.wcm.io/js/jquery.min.js"></script>
-  <script src="https://devops.wcm.io/js/bootstrap.min.js"></script>
-  <script src="https://devops.wcm.io/js/lightbox.min.js"></script>
-  <script src="https://devops.wcm.io/js/reflow-scroll.js"></script>
-  <script src="https://devops.wcm.io/js/json5.min.js"></script>
-  <script src="https://devops.wcm.io/js/reflow-json-jcr-convert.js"></script>
-  <script src="https://devops.wcm.io/js/highlight.min.js"></script>
+  <script src="./js/jquery.min.js"></script>
+  <script src="./js/bootstrap.min.js"></script>
+  <script src="./js/lightbox.min.js"></script>
+  <script src="./js/reflow-scroll.js"></script>
+  <script src="./js/json5.min.js"></script>
+  <script src="./js/reflow-json-jcr-convert.js"></script>
+  <script src="./js/highlight.min.js"></script>
 
 
-  <script src="https://devops.wcm.io/js/reflow-skin.js"></script>
+  <script src="./js/reflow-skin.js"></script>
 
   </body>
 </html>
