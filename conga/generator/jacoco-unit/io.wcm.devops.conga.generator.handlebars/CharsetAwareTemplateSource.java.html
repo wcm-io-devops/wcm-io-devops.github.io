@@ -25,41 +25,61 @@ import java.nio.charset.Charset;
 
 import org.apache.commons.io.IOUtils;
 
-import com.github.jknack.handlebars.io.AbstractTemplateSource;
+import com.github.jknack.handlebars.io.TemplateSource;
 
 import io.wcm.devops.conga.resource.Resource;
 
 /**
  * Charset-aware TemplateSource for handlebars.
  */
-@SuppressWarnings(&quot;java:S2160&quot;) // equals/hashCode is implemented in base class
-class CharsetAwareTemplateSource extends AbstractTemplateSource {
+class CharsetAwareTemplateSource implements TemplateSource {
 
   private final Resource file;
   private final String templateCharset;
   private final String location;
 
-<span class="fc" id="L42">  CharsetAwareTemplateSource(Resource file, String charset, String location) {</span>
-<span class="fc" id="L43">    this.file = file;</span>
-<span class="fc" id="L44">    this.templateCharset = charset;</span>
-<span class="fc" id="L45">    this.location = location;</span>
-<span class="fc" id="L46">  }</span>
+<span class="fc" id="L41">  CharsetAwareTemplateSource(Resource file, String charset, String location) {</span>
+<span class="fc" id="L42">    this.file = file;</span>
+<span class="fc" id="L43">    this.templateCharset = charset;</span>
+<span class="fc" id="L44">    this.location = location;</span>
+<span class="fc" id="L45">  }</span>
 
   @Override
   public String content(Charset charset) throws IOException {
-<span class="fc" id="L50">    try (InputStream is = file.getInputStream()) {</span>
-<span class="fc" id="L51">      return IOUtils.toString(is, templateCharset);</span>
+<span class="fc" id="L49">    try (InputStream is = file.getInputStream()) {</span>
+<span class="fc" id="L50">      return IOUtils.toString(is, templateCharset);</span>
     }
   }
 
   @Override
   public String filename() {
-<span class="fc" id="L57">    return location;</span>
+<span class="fc" id="L56">    return location;</span>
   }
 
   @Override
   public long lastModified() {
-<span class="nc" id="L62">    return file.getLastModified();</span>
+<span class="nc" id="L61">    return file.getLastModified();</span>
+  }
+
+  @Override
+  public int hashCode() {
+<span class="fc" id="L66">    return filename().hashCode();</span>
+  }
+
+  @Override
+  public boolean equals(Object obj) {
+<span class="fc bfc" id="L71" title="All 2 branches covered.">    if (this == obj) {</span>
+<span class="fc" id="L72">      return true;</span>
+    }
+<span class="pc bpc" id="L74" title="1 of 2 branches missed.">    if (obj instanceof TemplateSource that) {</span>
+<span class="fc" id="L75">      return filename().equals(that.filename());</span>
+    }
+<span class="nc" id="L77">    return false;</span>
+  }
+
+  @Override
+  public String toString() {
+<span class="fc" id="L82">    return filename();</span>
   }
 
 }
