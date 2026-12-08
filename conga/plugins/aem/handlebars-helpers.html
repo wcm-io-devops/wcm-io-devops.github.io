@@ -7,28 +7,28 @@
 
   <head>
     <meta charset="UTF-8" />
-    <title>CONGA - Custom Handlebars expressions for AEM – CONGA AEM Plugin</title>
+    <title>CONGA - Custom Handlebars expressions for AEM | CONGA AEM Plugin</title>
 
     <link rel="shortcut icon" href="https://wcm.io/images/favicon.ico">
     <link rel="apple-touch-icon" href="https://wcm.io/images/favicon-152.png">
 
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta name="description" content="${brandName}" />
+    <meta name="description" content="wcm.io DevOps - Tools for Configuration Management and Deployment" />
     <meta http-equiv="content-language" content="en" />
 
-    <link href="./css/bootstrap.min.css" rel="stylesheet" />
-    <link href="./css/docs.css" rel="stylesheet" />
-    <link href="./css/reflow-skin.css" rel="stylesheet" />
-    <link href="./css/highlightjs-style-github.min.css" rel="stylesheet" />
+    <link href="https://devops.wcm.io/css/bootstrap.min.css" rel="stylesheet" />
+    <link href="https://devops.wcm.io/css/docs.css" rel="stylesheet" />
+    <link href="https://devops.wcm.io/css/reflow-skin.css" rel="stylesheet" />
+    <link href="https://devops.wcm.io/css/highlightjs-style-github.min.css" rel="stylesheet" />
 
-    <link href="./css/lightbox.css" rel="stylesheet" />
+    <link href="https://devops.wcm.io/css/lightbox.css" rel="stylesheet" />
 
-    <link href="./css/site.css" rel="stylesheet" />
-    <link href="./css/print.css" rel="stylesheet" media="print" />
+    <link href="https://devops.wcm.io/css/site.css" rel="stylesheet" />
+    <link href="https://devops.wcm.io/css/print.css" rel="stylesheet" media="print" />
 
   </head>
 
-  <body class="page-$config.fileId project-$config.projectId" data-spy="scroll" data-offset="60" data-target="#toc-scroll-target" id="body">
+  <body class="page-handlebars-helpers project-io.wcm.devops.conga.plugins.aem.root" data-spy="scroll" data-offset="60" data-target="#toc-scroll-target" id="body">
 
     <div class="navbar navbar-fixed-top">
       <div class="navbar-inner">
@@ -38,58 +38,24 @@
             <span class="icon-bar"></span>
             <span class="icon-bar"></span>
           </a>
+          <a class="brand" href="../../..">wcm.io DevOps</a>
           <div class="nav-collapse collapse" id="top-nav-collapse">
             <ul class="nav pull-right">
-              <li class="active"><a title="GitHub project">GitHub project</a></li>
-              <li class="dropdown active">
-                <a href="#" class="dropdown-toggle" data-toggle="dropdown">Main <b class="caret"></b></a>
-                <ul class="dropdown-menu">
-                  <li class="active"><a title="Home">Home</a></li>
-                  <li class="active"><a title="Platforms">Platforms</a></li>
-                  <li class="active"><a title="Maven Repositories">Maven Repositories</a></li>
-                  <li class="active"><a title="GitHub project">GitHub project</a></li>
-                  <li class="active"><a title="Subprojects">Subprojects</a></li>
-                  <li class="active"><a title="License">License</a></li>
-                  <li class="active"><a title="Commercial Support">Commercial Support</a></li>
-                  <li class="active"><a title="Imprint">Imprint</a></li>
-                  <li class="active"><a title="Privacy Policy">Privacy Policy</a></li>
-                </ul>
-              </li>
-              <li class="dropdown active">
+              <li ><a href="http://github.com/wcm-io-devops" title="GitHub project" class="externalLink">GitHub project</a></li>
+              <li class="dropdown">
                 <a href="#" class="dropdown-toggle" data-toggle="dropdown">Categories <b class="caret"></b></a>
                 <ul class="dropdown-menu">
-                  <li class="active"><a title="CONGA - CONfiguration GenerAtor">CONGA - CONfiguration GenerAtor</a></li>
+                  <li ><a href="../../" title="CONGA - CONfiguration GenerAtor">CONGA - CONfiguration GenerAtor</a></li>
                 </ul>
               </li>
-              <li class="dropdown active">
+              <li class="dropdown">
                 <a href="#" class="dropdown-toggle" data-toggle="dropdown">Contribute <b class="caret"></b></a>
                 <ul class="dropdown-menu">
-                  <li class="active"><a title="Contribute">Contribute</a></li>
-                  <li class="active"><a title="Issues">Issues</a></li>
-                  <li class="active"><a title="Wiki">Wiki</a></li>
-                  <li class="active"><a title="Mailing Lists">Mailing Lists</a></li>
-                  <li class="active"><a title="Fork on GitHub">Fork on GitHub</a></li>
-                </ul>
-              </li>
-              <li class="dropdown active">
-                <a href="#" class="dropdown-toggle" data-toggle="dropdown">Maven documentation <b class="caret"></b></a>
-                <ul class="dropdown-menu">
-                  <li class="dropdown-submenu active">
-                    <a title="Project Information">Project Information</a>
-                    <ul class="dropdown-menu">
-                      <li class="active"><a title="About">About</a></li>
-                      <li class="active"><a title="Dependencies">Dependencies</a></li>
-                      <li class="active"><a title="Source Code Management">Source Code Management</a></li>
-                      <li class="active"><a title="Licenses">Licenses</a></li>
-                      <li class="active"><a title="Summary">Summary</a></li>
-                    </ul>
-                  </li>
-                  <li class="dropdown-submenu active">
-                    <a title="Project Reports">Project Reports</a>
-                    <ul class="dropdown-menu">
-                      <li class="active"><a title="Changes">Changes</a></li>
-                    </ul>
-                  </li>
+                  <li ><a href="https://wcm.io/contribute.html" title="Contribute" class="externalLink">Contribute</a></li>
+                  <li ><a href="https://github.com/wcm-io-devops" title="Issues" class="externalLink">Issues</a></li>
+                  <li ><a href="https://wcm-io.atlassian.net/wiki/" title="Wiki" class="externalLink">Wiki</a></li>
+                  <li ><a href="https://wcm.io/mailing-lists.html" title="Mailing Lists" class="externalLink">Mailing Lists</a></li>
+                  <li ><a href="http://github.com/wcm-io-devops" title="Fork on GitHub" class="externalLink">Fork on GitHub</a></li>
                 </ul>
               </li>
             </ul>
@@ -108,7 +74,8 @@
     <div class="row" id="banner">
       <div class="span12">
         <div class="pull-left">
-          <a href="" id="bannerLeft"><h1><img src='https://wcm.io/images/favicon-16@3x.png'/> wcm.io DevOps</h1></a>
+          <a href="../../../" id="bannerLeft"><h1><img src='https://wcm.io/images/favicon-16@3x.png'/> wcm.io DevOps</h1></a>
+          <p class="lead">Tools for Configuration Management and Deployment</p>
         </div>
         <div class="pull-right">
           <div id="bannerRight"><h1><image src='https://devops.wcm.io/conga/images/conga.png' style='height:120px'/></h1></div>
@@ -118,9 +85,9 @@
   </div>
     <div>
       <ul class="breadcrumb">
-        <li><a title="wcm.io DevOps">wcm.io DevOps</a></li>
+        <li><a href="../../../" title="wcm.io DevOps">wcm.io DevOps</a></li>
         <li class="divider">/</li>
-        <li><a title="CONGA AEM Plugin">CONGA AEM Plugin</a></li>
+        <li><a href="index.html" title="CONGA AEM Plugin">CONGA AEM Plugin</a></li>
         <li class="divider">/</li>
         <li>CONGA - Custom Handlebars expressions for AEM</li>
       </ul>
@@ -129,9 +96,158 @@
 
   <div class="main-body">
   <div class="row">
-    <div class="span12">
+    <div class="span8">
       <div class="body-content">
-$bodyWithHeader
+<section>
+ <section>
+  <a id="CONGA_-_Custom_Handlebars_expressions_for_AEM"></a>
+  <div class="page-header">
+   <h2 id="conga_-_custom_handlebars_expressions_for_aem">CONGA - Custom Handlebars expressions for AEM</h2>
+  </div>
+  <p>By using CONGA handlebars helper plugins it is possible to extend handlebars by registering custom expressions. Out of the box CONGA AEM plugin ships with a set of built-in custom expressions documented in this chapter.</p>
+  <p>The basic handlebars expressions are documented in the <a href="../../handlebars-quickstart.html">Handlebars quickstart</a>. CONGA itself also ships with a set of <a href="../../handlebars-helpers.html">Custom Handlebars expressions</a>.</p>
+  <section>
+   <a id="aemCryptoEncrypt"></a>
+   <h3 id="aemcryptoencrypt">aemCryptoEncrypt</h3>
+   <p><em>This works only with (unobfuscated) crypto keys for AEM 6.3 an up.</em></p>
+   <p>Encrypts a password or other secret with the AEM crypto AES key.</p>
+   <pre><code class="nohighlight nocode">{{aemCryptoEncrypt passwordVariable}}
+</code></pre>
+   <p>This requires a plugin configuration that defines the path to the AEM crypto key to use (which has to be deployed to the target instances as well):</p>
+   <pre><code class="language-xml">&lt;plugin&gt;
+  &lt;groupId&gt;io.wcm.devops.conga&lt;/groupId&gt;
+  &lt;artifactId&gt;conga-maven-plugin&lt;/artifactId&gt;
+  &lt;extensions&gt;true&lt;/extensions&gt;
+  &lt;configuration&gt;
+    &lt;pluginConfig&gt;
+      aem-plugin;cryptoAesKeyUrl=classpath:/crypto/master
+    &lt;/pluginConfig&gt;
+  &lt;/configuration&gt;
+&lt;/plugin&gt;
+</code></pre>
+   <p>It is recommended to encrypt the key in your SCM using Ansible Vault and reference it like this: <code>aem-plugin;cryptoAesKeyUrl=ansible-vault:classpath:/crypto/master</code>. You can store it on other locations as well (filesystem, Maven, HTTP etc.).</p>
+   <p>If you want to write a generic template that runs with and without having a crypto key available you can add a <code>ignoreMissingKey</code> parameter - but in this case the password or secret is inserted unencrypted if the key is missing!</p>
+   <pre><code class="nohighlight nocode">{{aemCryptoEncrypt passwordVariable ignoreMissingKey=true}}
+</code></pre>
+   <table class="bodyTable table table-striped table-hover">
+    <thead>
+     <tr class="a">
+      <th>Plugin configuration parameter</th>
+      <th>Description</th>
+     </tr>
+    </thead>
+    <tbody>
+     <tr class="b">
+      <td><code>cryptoAesKeyUrl</code></td>
+      <td>Path to the AEM crypto key to use</td>
+     </tr>
+     <tr class="a">
+      <td><code>cryptoSkip</code></td>
+      <td>If set to <code>true</code> encryption is skipped and the value ins inserted unencrypted.</td>
+     </tr>
+    </tbody>
+   </table>
+  </section>
+  <section>
+   <a id="httpHost"></a>
+   <h3 id="httphost">httpHost</h3>
+   <p>Renders the HTTP host with port, when the port is not the default one (80).</p>
+   <p><strong>Example 1 (default port):</strong></p>
+   <pre><code class="nohighlight nocode">{{httpHost "localhost" port=80 }}
+</code></pre>
+   <p>Result: <code>localhost</code></p>
+   <p><strong>Example 2 (custom port):</strong></p>
+   <pre><code class="nohighlight nocode">{{httpHost "localhost" port=8080 }}
+</code></pre>
+   <p>Result: <code>localhost:8080</code></p>
+  </section>
+  <section>
+   <a id="httpHostSsl"></a>
+   <h3 id="httphostssl">httpHostSsl</h3>
+   <p>Renders the SSL HTTP host with port, when the port is not the default one (443).</p>
+   <p><strong>Example 1 (default port):</strong></p>
+   <pre><code class="nohighlight nocode">{{httpHost "localhost" port=443 }}
+</code></pre>
+   <p>Result: <code>localhost</code></p>
+   <p><strong>Example 2 (custom port):</strong></p>
+   <pre><code class="nohighlight nocode">{{httpHost "localhost" port=8443 }}
+</code></pre>
+   <p>Result: <code>localhost:8443</code></p>
+  </section>
+  <section>
+   <a id="oakPasswordHash"></a>
+   <h3 id="oakpasswordhash">oakPasswordHash</h3>
+   <p>Generates a password hash for an Oak JCR user from a plain text password.</p>
+   <pre><code class="nohighlight nocode">{{oakPasswordHash passwordVariable}}
+</code></pre>
+  </section>
+  <section>
+   <a id="oakAuthorizableUuid"></a>
+   <h3 id="oakauthorizableuuid">oakAuthorizableUuid</h3>
+   <p>Generates a UUID for an authorizable node by deriving it from the authorizable Id.</p>
+   <pre><code class="nohighlight nocode">{{oakAuthorizableUuid authorizableId}}
+</code></pre>
+  </section>
+  <section>
+   <a id="webconsolePasswordHash"></a>
+   <h3 id="webconsolepasswordhash">webconsolePasswordHash</h3>
+   <p>Generates a password hash for the Apache Felix Webconsole (felix.webconsole.password).</p>
+   <pre><code class="nohighlight nocode">{{webconsolePasswordHash passwordVariable}}
+</code></pre>
+  </section>
+  <section>
+   <a id="aemHttpdFilter"></a>
+   <h3 id="aemhttpdfilter">aemHttpdFilter</h3>
+   <p>Generates HTTPd allow from/required rules for a filter expression. Supports both Apache 2.2 and 2.4. See <a href="../../definitions/aem/">CONGA AEM Definitions</a> for an usage example.</p>
+   <pre><code class="nohighlight nocode"># Location filter
+{{#each httpd.accessRestriction.locationFilter~}}
+{{aemHttpdFilter this allowFromKey="httpd.accessRestriction.adminAccessFromIp" allowFromHostKey="httpd.accessRestriction.adminAccessFromHost"}}
+{{/each~}}
+</code></pre>
+  </section>
+  <section>
+   <a id="aemDispatcherFilter"></a>
+   <h3 id="aemdispatcherfilter">aemDispatcherFilter</h3>
+   <p>Generates AEM dispatcher filter rules for a filter expression. See <a href="../../definitions/aem/">CONGA AEM Definitions</a> for an usage example.</p>
+   <pre><code class="nohighlight nocode">  /filter
+    {
+{{~#each dispatcher.filter}}
+      /{{@index}}
+        {{{aemDispatcherFilter this}}}
+{{~/each}}
+    }
+</code></pre>
+  </section>
+  <section>
+   <a id="httpdCloudManagerConditional.2C_withAllCloudManagerConditional"></a>
+   <h3 id="httpdcloudmanagerconditional_withallcloudmanagerco">httpdCloudManagerConditional, withAllCloudManagerConditional</h3>
+   <p>Used to build envrionment-conditional configuration sections for AEM cloud service.</p>
+  </section>
+ </section>
+</section>
+      </div>
+    </div>
+    <div class="span4">
+      <div id="toc-sidebar">
+        <div class="well">
+          <ul class="nav nav-list">
+            <li class="nav-header">Table of Contents</li>
+    <li class="dropdown"><a href="#conga_-_custom_handlebars_expressions_for_aem" title="CONGA - Custom Handlebars expressions for AEM">CONGA - Custom Handlebars expressions for AEM <b class="caret"></b></a>
+      <ul class="nav nav-list">
+    <li><a href="#aemcryptoencrypt" title="aemCryptoEncrypt">aemCryptoEncrypt</a>
+    <li><a href="#httphost" title="httpHost">httpHost</a>
+    <li><a href="#httphostssl" title="httpHostSsl">httpHostSsl</a>
+    <li><a href="#oakpasswordhash" title="oakPasswordHash">oakPasswordHash</a>
+    <li><a href="#oakauthorizableuuid" title="oakAuthorizableUuid">oakAuthorizableUuid</a>
+    <li><a href="#webconsolepasswordhash" title="webconsolePasswordHash">webconsolePasswordHash</a>
+    <li><a href="#aemhttpdfilter" title="aemHttpdFilter">aemHttpdFilter</a>
+    <li><a href="#aemdispatcherfilter" title="aemDispatcherFilter">aemDispatcherFilter</a>
+    <li><a href="#httpdcloudmanagerconditional_withallcloudmanagerco" title="httpdCloudManagerConditional, withAllCloudManagerConditional">httpdCloudManagerConditional, withAllCloudManagerConditional</a>
+        <li class="divider"></li>
+      </ul>
+    </li>
+          </ul>
+        </div>
       </div>
     </div>
   </div>
@@ -144,86 +260,79 @@ $bodyWithHeader
   <footer class="well">
     <div class="container">
       <div class="row">
-        <div class="span9 bottom-nav">
+        <div class="span2 bottom-nav">
           <ul class="nav nav-list">
             <li class="nav-header">Main</li>
-            <li class="active">
-              <a href="#" title="Home">Home</a>
+            <li >
+              <a href="../../../" title="Home">Home</a>
             </li>
-            <li class="active">
-              <a href="#" title="Platforms">Platforms</a>
+            <li >
+              <a href="../../../platforms.html" title="Platforms">Platforms</a>
             </li>
-            <li class="active">
-              <a href="#" title="Maven Repositories">Maven Repositories</a>
+            <li >
+              <a href="../../../maven.html" title="Maven Repositories">Maven Repositories</a>
             </li>
-            <li class="active">
-              <a href="#" title="GitHub project">GitHub project</a>
+            <li >
+              <a href="http://github.com/wcm-io-devops" title="GitHub project" class="externalLink">GitHub project</a>
             </li>
-            <li class="active">
-              <a href="#" title="Subprojects">Subprojects</a>
+            <li >
+              <a href="https://wcm.io/subprojects.html" title="Subprojects" class="externalLink">Subprojects</a>
             </li>
-            <li class="active">
-              <a href="#" title="License">License</a>
+            <li >
+              <a href="http://www.apache.org/licenses/LICENSE-2.0.txt" title="License" class="externalLink">License</a>
             </li>
-            <li class="active">
-              <a href="#" title="Commercial Support">Commercial Support</a>
+            <li >
+              <a href="https://wcm.io/commercial-support.html" title="Commercial Support" class="externalLink">Commercial Support</a>
             </li>
-            <li class="active">
-              <a href="#" title="Imprint">Imprint</a>
+            <li >
+              <a href="https://diva-e.com/en/imprint/" title="Imprint" class="externalLink">Imprint</a>
             </li>
-            <li class="active">
-              <a href="#" title="Privacy Policy">Privacy Policy</a>
-            </li>
-            <li class="nav-header">Categories</li>
-            <li class="active">
-              <a href="#" title="CONGA - CONfiguration GenerAtor">CONGA - CONfiguration GenerAtor</a>
-            </li>
-            <li class="nav-header">Contribute</li>
-            <li class="active">
-              <a href="#" title="Contribute">Contribute</a>
-            </li>
-            <li class="active">
-              <a href="#" title="Issues">Issues</a>
-            </li>
-            <li class="active">
-              <a href="#" title="Wiki">Wiki</a>
-            </li>
-            <li class="active">
-              <a href="#" title="Mailing Lists">Mailing Lists</a>
-            </li>
-            <li class="active">
-              <a href="#" title="Fork on GitHub">Fork on GitHub</a>
-            </li>
-            <li class="nav-header">Maven documentation</li>
-            <li class="active">
-              <a href="#" title="Project Information">Project Information <i class="icon-chevron-down"></i></a>
-              <ul class="nav nav-list">
-            <li class="active">
-              <a href="#" title="About">About</a>
-            </li>
-            <li class="active">
-              <a href="#" title="Dependencies">Dependencies</a>
-            </li>
-            <li class="active">
-              <a href="#" title="Source Code Management">Source Code Management</a>
-            </li>
-            <li class="active">
-              <a href="#" title="Licenses">Licenses</a>
-            </li>
-            <li class="active">
-              <a href="#" title="Summary">Summary</a>
-            </li>
-              </ul>
-            </li>
-            <li class="active">
-              <a href="#" title="Project Reports">Project Reports <i class="icon-chevron-down"></i></a>
-              <ul class="nav nav-list">
-            <li class="active">
-              <a href="#" title="Changes">Changes</a>
-            </li>
-              </ul>
+            <li >
+              <a href="https://wcm.io/privacy.html" title="Privacy Policy" class="externalLink">Privacy Policy</a>
             </li>
           </ul>
+        </div>
+        <div class="span2 bottom-nav">
+          <ul class="nav nav-list">
+            <li class="nav-header">Categories</li>
+            <li >
+              <a href="../../" title="CONGA - CONfiguration GenerAtor">CONGA - CONfiguration GenerAtor</a>
+            </li>
+          </ul>
+        </div>
+        <div class="span2 bottom-nav">
+          <ul class="nav nav-list">
+            <li class="nav-header">Contribute</li>
+            <li >
+              <a href="https://wcm.io/contribute.html" title="Contribute" class="externalLink">Contribute</a>
+            </li>
+            <li >
+              <a href="https://github.com/wcm-io-devops" title="Issues" class="externalLink">Issues</a>
+            </li>
+            <li >
+              <a href="https://wcm-io.atlassian.net/wiki/" title="Wiki" class="externalLink">Wiki</a>
+            </li>
+            <li >
+              <a href="https://wcm.io/mailing-lists.html" title="Mailing Lists" class="externalLink">Mailing Lists</a>
+            </li>
+            <li >
+              <a href="http://github.com/wcm-io-devops" title="Fork on GitHub" class="externalLink">Fork on GitHub</a>
+            </li>
+          </ul>
+        </div>
+        <div class="span3 bottom-nav">
+          <ul class="nav nav-list">
+            <li class="nav-header">Maven documentation</li>
+            <li >
+              <a href="project-info.html" title="Project Information">Project Information <i class="icon-chevron-right"></i></a>
+            </li>
+            <li >
+              <a href="project-reports.html" title="Project Reports">Project Reports <i class="icon-chevron-right"></i></a>
+            </li>
+          </ul>
+        </div>
+        <div class="span3 bottom-description">
+          <blockquote>wcm.io DevOps is an Open Source project which provides tools for configuration management and deployment.</blockquote>
         </div>
       </div>
     </div>
@@ -234,24 +343,23 @@ $bodyWithHeader
       <div class="span12">
         <p class="pull-right"><a href="#body">Back to top</a></p>
         <p class="copyright">Copyright &copy;2015-2026 <a href="https://devops.wcm.io">wcm.io DevOps</a>. All Rights Reserved.</p>
-        <p class="version-date"><span class="projectVersion">Version: 2.25.1-SNAPSHOT. </span><span class="publishDate">Last Published: 1980-02-01. </span></p>
-        <p><a href="https://github.com/andriusvelykis/reflow-maven-skin" title="Reflow Maven skin">Reflow Maven skin</a> by <a href="http://andrius.velykis.lt" target="_blank" title="Andrius Velykis">Andrius Velykis</a>.</p>
+        <p class="version-date"><span class="projectVersion">Version: 2.25.1-SNAPSHOT. </span><span class="publishDate">Last Published: 2026-12-08. </span></p>
       </div>
     </div>
   </div>
 
   <!-- JavaScript
   ================================================== -->
-  <script src="./js/jquery.min.js"></script>
-  <script src="./js/bootstrap.min.js"></script>
-  <script src="./js/lightbox.min.js"></script>
-  <script src="./js/reflow-scroll.js"></script>
-  <script src="./js/json5.min.js"></script>
-  <script src="./js/reflow-json-jcr-convert.js"></script>
-  <script src="./js/highlight.min.js"></script>
+  <script src="https://devops.wcm.io/js/jquery.min.js"></script>
+  <script src="https://devops.wcm.io/js/bootstrap.min.js"></script>
+  <script src="https://devops.wcm.io/js/lightbox.min.js"></script>
+  <script src="https://devops.wcm.io/js/reflow-scroll.js"></script>
+  <script src="https://devops.wcm.io/js/json5.min.js"></script>
+  <script src="https://devops.wcm.io/js/reflow-json-jcr-convert.js"></script>
+  <script src="https://devops.wcm.io/js/highlight.min.js"></script>
 
 
-  <script src="./js/reflow-skin.js"></script>
+  <script src="https://devops.wcm.io/js/reflow-skin.js"></script>
 
   </body>
 </html>

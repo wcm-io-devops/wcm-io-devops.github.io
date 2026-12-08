@@ -7,28 +7,28 @@
 
   <head>
     <meta charset="UTF-8" />
-    <title>conga-aem:package-install – CONGA AEM Maven Plugin</title>
+    <title>conga-aem:package-install | CONGA AEM Maven Plugin</title>
 
     <link rel="shortcut icon" href="https://wcm.io/images/favicon.ico">
     <link rel="apple-touch-icon" href="https://wcm.io/images/favicon-152.png">
 
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta name="description" content="${brandName}" />
+    <meta name="description" content="wcm.io DevOps - Tools for Configuration Management and Deployment" />
     <meta http-equiv="content-language" content="en" />
 
-    <link href="./css/bootstrap.min.css" rel="stylesheet" />
-    <link href="./css/docs.css" rel="stylesheet" />
-    <link href="./css/reflow-skin.css" rel="stylesheet" />
-    <link href="./css/highlightjs-style-github.min.css" rel="stylesheet" />
+    <link href="https://devops.wcm.io/css/bootstrap.min.css" rel="stylesheet" />
+    <link href="https://devops.wcm.io/css/docs.css" rel="stylesheet" />
+    <link href="https://devops.wcm.io/css/reflow-skin.css" rel="stylesheet" />
+    <link href="https://devops.wcm.io/css/highlightjs-style-github.min.css" rel="stylesheet" />
 
-    <link href="./css/lightbox.css" rel="stylesheet" />
+    <link href="https://devops.wcm.io/css/lightbox.css" rel="stylesheet" />
 
-    <link href="./css/site.css" rel="stylesheet" />
-    <link href="./css/print.css" rel="stylesheet" media="print" />
+    <link href="https://devops.wcm.io/css/site.css" rel="stylesheet" />
+    <link href="https://devops.wcm.io/css/print.css" rel="stylesheet" media="print" />
 
   </head>
 
-  <body class="page-$config.fileId project-$config.projectId" data-spy="scroll" data-offset="60" data-target="#toc-scroll-target" id="body">
+  <body class="page-package-install-mojo project-conga-aem-maven-plugin" data-spy="scroll" data-offset="60" data-target="#toc-scroll-target" id="body">
 
     <div class="navbar navbar-fixed-top">
       <div class="navbar-inner">
@@ -38,66 +38,24 @@
             <span class="icon-bar"></span>
             <span class="icon-bar"></span>
           </a>
+          <a class="brand" href="../../../..">wcm.io DevOps</a>
           <div class="nav-collapse collapse" id="top-nav-collapse">
             <ul class="nav pull-right">
-              <li class="active"><a title="GitHub project">GitHub project</a></li>
-              <li class="dropdown active">
-                <a href="#" class="dropdown-toggle" data-toggle="dropdown">Main <b class="caret"></b></a>
-                <ul class="dropdown-menu">
-                  <li class="active"><a title="Home">Home</a></li>
-                  <li class="active"><a title="Platforms">Platforms</a></li>
-                  <li class="active"><a title="Maven Repositories">Maven Repositories</a></li>
-                  <li class="active"><a title="GitHub project">GitHub project</a></li>
-                  <li class="active"><a title="Subprojects">Subprojects</a></li>
-                  <li class="active"><a title="License">License</a></li>
-                  <li class="active"><a title="Commercial Support">Commercial Support</a></li>
-                  <li class="active"><a title="Imprint">Imprint</a></li>
-                  <li class="active"><a title="Privacy Policy">Privacy Policy</a></li>
-                </ul>
-              </li>
-              <li class="dropdown active">
+              <li ><a href="http://github.com/wcm-io-devops" title="GitHub project" class="externalLink">GitHub project</a></li>
+              <li class="dropdown">
                 <a href="#" class="dropdown-toggle" data-toggle="dropdown">Categories <b class="caret"></b></a>
                 <ul class="dropdown-menu">
-                  <li class="active"><a title="CONGA - CONfiguration GenerAtor">CONGA - CONfiguration GenerAtor</a></li>
+                  <li ><a href="../../../../conga/" title="CONGA - CONfiguration GenerAtor">CONGA - CONfiguration GenerAtor</a></li>
                 </ul>
               </li>
-              <li class="dropdown active">
+              <li class="dropdown">
                 <a href="#" class="dropdown-toggle" data-toggle="dropdown">Contribute <b class="caret"></b></a>
                 <ul class="dropdown-menu">
-                  <li class="active"><a title="Contribute">Contribute</a></li>
-                  <li class="active"><a title="Issues">Issues</a></li>
-                  <li class="active"><a title="Wiki">Wiki</a></li>
-                  <li class="active"><a title="Mailing Lists">Mailing Lists</a></li>
-                  <li class="active"><a title="Fork on GitHub">Fork on GitHub</a></li>
-                </ul>
-              </li>
-              <li class="dropdown active">
-                <a href="#" class="dropdown-toggle" data-toggle="dropdown">Maven documentation <b class="caret"></b></a>
-                <ul class="dropdown-menu">
-                  <li class="dropdown-submenu active">
-                    <a title="Project Information">Project Information</a>
-                    <ul class="dropdown-menu">
-                      <li class="active"><a title="About">About</a></li>
-                      <li class="active"><a title="Dependencies">Dependencies</a></li>
-                      <li class="active"><a title="Source Code Management">Source Code Management</a></li>
-                      <li class="active"><a title="Licenses">Licenses</a></li>
-                      <li class="active"><a title="Summary">Summary</a></li>
-                    </ul>
-                  </li>
-                  <li class="dropdown-submenu active">
-                    <a title="Project Reports">Project Reports</a>
-                    <ul class="dropdown-menu">
-                      <li class="active"><a title="Javadoc">Javadoc</a></li>
-                      <li class="active"><a title="Source Xref">Source Xref</a></li>
-                      <li class="active"><a title="Checkstyle">Checkstyle</a></li>
-                      <li class="active"><a title="PMD">PMD</a></li>
-                      <li class="active"><a title="CPD">CPD</a></li>
-                      <li class="active"><a title="Tag List">Tag List</a></li>
-                      <li class="active"><a title="SpotBugs">SpotBugs</a></li>
-                      <li class="active"><a title="JaCoCo">JaCoCo</a></li>
-                      <li class="active"><a title="Plugin Details">Plugin Details</a></li>
-                    </ul>
-                  </li>
+                  <li ><a href="https://wcm.io/contribute.html" title="Contribute" class="externalLink">Contribute</a></li>
+                  <li ><a href="https://github.com/wcm-io-devops" title="Issues" class="externalLink">Issues</a></li>
+                  <li ><a href="https://wcm-io.atlassian.net/wiki/" title="Wiki" class="externalLink">Wiki</a></li>
+                  <li ><a href="https://wcm.io/mailing-lists.html" title="Mailing Lists" class="externalLink">Mailing Lists</a></li>
+                  <li ><a href="http://github.com/wcm-io-devops" title="Fork on GitHub" class="externalLink">Fork on GitHub</a></li>
                 </ul>
               </li>
             </ul>
@@ -116,7 +74,8 @@
     <div class="row" id="banner">
       <div class="span12">
         <div class="pull-left">
-          <a href="" id="bannerLeft"><h1><img src='https://wcm.io/images/favicon-16@3x.png'/> wcm.io DevOps</h1></a>
+          <a href="../../../../" id="bannerLeft"><h1><img src='https://wcm.io/images/favicon-16@3x.png'/> wcm.io DevOps</h1></a>
+          <p class="lead">Tools for Configuration Management and Deployment</p>
         </div>
         <div class="pull-right">
         </div>
@@ -125,11 +84,11 @@
   </div>
     <div>
       <ul class="breadcrumb">
-        <li><a title="wcm.io DevOps">wcm.io DevOps</a></li>
+        <li><a href="../../../../" title="wcm.io DevOps">wcm.io DevOps</a></li>
         <li class="divider">/</li>
-        <li><a title="CONGA AEM Plugin">CONGA AEM Plugin</a></li>
+        <li><a href="../parent_toplevel/io.wcm.devops.conga.plugins.aem.parent/index.html" title="CONGA AEM Plugin">CONGA AEM Plugin</a></li>
         <li class="divider">/</li>
-        <li><a title="CONGA AEM Maven Plugin">CONGA AEM Maven Plugin</a></li>
+        <li><a href="index.html" title="CONGA AEM Maven Plugin">CONGA AEM Maven Plugin</a></li>
         <li class="divider">/</li>
         <li>conga-aem:package-install</li>
       </ul>
@@ -138,9 +97,723 @@
 
   <div class="main-body">
   <div class="row">
-    <div class="span12">
+    <div class="span8">
       <div class="body-content">
-$bodyWithHeader
+<section>
+ <a id="conga-aem.3Apackage-install"></a>
+ <div class="page-header">
+  <h1 id="conga-aempackage-install">conga-aem:package-install</h1>
+ </div>
+ <p><strong>Full name</strong>:</p>
+ <p>io.wcm.devops.conga.plugins:conga-aem-maven-plugin:2.25.1-SNAPSHOT:package-install</p>
+ <p><strong>Description</strong>:</p>
+ <p>Installs all AEM content packages and OSGi bundles to AEM which are referenced in a model.yaml generated by CONGA for a node.</p>
+ <p><strong>Attributes</strong>:</p>
+ <ul>
+  <li>The goal is thread-safe and supports parallel builds.</li>
+ </ul>
+ <section>
+  <a id="Required_Parameters"></a>
+  <h2 id="required_parameters">Required Parameters</h2>
+  <table class="bodyTable table table-striped table-hover">
+   <thead>
+    <tr class="a">
+     <th>Name</th>
+     <th>Type</th>
+     <th>Since</th>
+     <th>Description</th>
+    </tr>
+   </thead>
+   <tbody>
+    <tr class="b">
+     <td><a href="#nodeDirectory"><code>&lt;nodeDirectory&gt;</code></a></td>
+     <td><code>File</code></td>
+     <td><code>-</code></td>
+     <td>Directory with the generated CONGA configuration containing the model.yaml.<br><strong>User Property</strong>: <code>conga.nodeDirectory</code></td>
+    </tr>
+    <tr class="a">
+     <td><a href="#serviceURL"><code>&lt;serviceURL&gt;</code></a></td>
+     <td><code>String</code></td>
+     <td><code>-</code></td>
+     <td>The URL of the HTTP service API of the CRX package manager. 
+      <p>See <a href="http://dev.day.com/docs/en/crx/current/how_to/package_manager.html#Managing%20Packages%20on%20the%20Command%20Line">CRX HTTP service Interface</a> for details on this interface.</p><br><strong>Default</strong>: <code>http://localhost:4502/crx/packmgr/service</code><br><strong>User Property</strong>: <code>vault.serviceURL</code></td>
+    </tr>
+    <tr class="b">
+     <td><a href="#slingPluginVersion"><code>&lt;slingPluginVersion&gt;</code></a></td>
+     <td><code>String</code></td>
+     <td><code>-</code></td>
+     <td>Version of Sling plugin<br><strong>Default</strong>: <code>2.4.2</code><br><strong>User Property</strong>: <code>sling.plugin.version</code></td>
+    </tr>
+   </tbody>
+  </table>
+ </section>
+ <section>
+  <a id="Optional_Parameters"></a>
+  <h2 id="optional_parameters">Optional Parameters</h2>
+  <table class="bodyTable table table-striped table-hover">
+   <thead>
+    <tr class="a">
+     <th>Name</th>
+     <th>Type</th>
+     <th>Since</th>
+     <th>Description</th>
+    </tr>
+   </thead>
+   <tbody>
+    <tr class="b">
+     <td><a href="#bundleStatusBlacklistBundleNames"><code>&lt;bundleStatusBlacklistBundleNames&gt;</code></a></td>
+     <td><code>String[]</code></td>
+     <td><code>-</code></td>
+     <td>Patterns for symbolic names of bundles that are expected to be not present in bundle list. If any of these bundles are found in the bundle list, this system is assumed as not ready for installing further packages because a previous installation (e.g. of AEM service pack) is still in progress.<br><strong>Default</strong>: <code>^updater\.aem.*$</code><br><strong>User Property</strong>: <code>vault.bundleStatusBlacklistBundleNames</code></td>
+    </tr>
+    <tr class="a">
+     <td><a href="#bundleStatusURL"><code>&lt;bundleStatusURL&gt;</code></a></td>
+     <td><code>String</code></td>
+     <td><code>-</code></td>
+     <td>Bundle status JSON URL. If an URL is configured the activation status of all bundles in the system is checked before it is tried to upload and install a new package and after each upload. 
+      <p>If not all bundles are activated the upload is delayed up to <code>bundleStatusWaitLimit</code><!-- no javadoc sites associated --> seconds, every 5 seconds the activation status is checked anew.</p>
+      <p>Expected is an URL like: http://localhost:4502/system/console/bundles/.json</p>
+      <p>If the URL is not set it is derived from serviceURL. If set to "-" the status check is disabled.</p><br><strong>User Property</strong>: <code>vault.bundleStatusURL</code></td>
+    </tr>
+    <tr class="b">
+     <td><a href="#bundleStatusWaitLimit"><code>&lt;bundleStatusWaitLimit&gt;</code></a></td>
+     <td><code>int</code></td>
+     <td><code>-</code></td>
+     <td>Number of seconds to wait as maximum for a positive bundle status check. If this limit is reached and the bundle status is still not positive the install of the package proceeds anyway.<br><strong>Default</strong>: <code>360</code><br><strong>User Property</strong>: <code>vault.bundleStatusWaitLimit</code></td>
+    </tr>
+    <tr class="a">
+     <td><a href="#bundleStatusWhitelistBundleNames"><code>&lt;bundleStatusWhitelistBundleNames&gt;</code></a></td>
+     <td><code>String[]</code></td>
+     <td><code>-</code></td>
+     <td>Patterns for symbolic names of bundles that are ignored in bundle list. The state of these bundles has no effect on the bundle status check.<br><strong>Default</strong>: <code>^com\.day\.crx\.crxde-support$,^com\.adobe\.granite\.crx-explorer$,^com\.adobe\.granite\.crxde-lite$,^org\.apache\.sling\.jcr\.webdav$,^org\.apache\.sling\.jcr\.davex$</code><br><strong>User Property</strong>: <code>vault.bundleStatusWhitelistBundleNames</code></td>
+    </tr>
+    <tr class="b">
+     <td><a href="#consoleOauth2AccessToken"><code>&lt;consoleOauth2AccessToken&gt;</code></a></td>
+     <td><code>String</code></td>
+     <td><code>-</code></td>
+     <td>OAuth 2 access token to authenticate against the remote CRX system (Felix console). If this is configured, username and password are ignored. Defaults to value from <code>authenticationBearerToken</code>.<br><strong>User Property</strong>: <code>console.consoleOauth2AccessToken</code></td>
+    </tr>
+    <tr class="a">
+     <td><a href="#consolePassword"><code>&lt;consolePassword&gt;</code></a></td>
+     <td><code>String</code></td>
+     <td><code>-</code></td>
+     <td>The password to authenticate against the remote CRX system (Felix console). Defaults to the value from <code>password</code>.<br><strong>User Property</strong>: <code>console.password</code></td>
+    </tr>
+    <tr class="b">
+     <td><a href="#consoleUserId"><code>&lt;consoleUserId&gt;</code></a></td>
+     <td><code>String</code></td>
+     <td><code>-</code></td>
+     <td>The user name to authenticate as against the remote CRX system (Felix console). Defaults to the value from <code>userId</code>.<br><strong>User Property</strong>: <code>console.userId</code></td>
+    </tr>
+    <tr class="a">
+     <td><a href="#delayAfterInstallSec"><code>&lt;delayAfterInstallSec&gt;</code></a></td>
+     <td><code>Integer</code></td>
+     <td><code>-</code></td>
+     <td>Delay further steps after package installation by this amount of seconds<br><strong>User Property</strong>: <code>vault.delayAfterInstallSec</code></td>
+    </tr>
+    <tr class="b">
+     <td><a href="#dependencyHandling"><code>&lt;dependencyHandling&gt;</code></a></td>
+     <td><code>DependencyHandling</code></td>
+     <td><code>-</code></td>
+     <td>Defines how package dependencies are handled on package installation. Possible values: <code>IGNORE</code>, <code>BEST_EFFORT</code>, <code>REQUIRED</code>, <code>STRICT</code>. If not set, the package manager's default is used (<code>REQUIRED</code>). Only supported for CRX package manager.<br><strong>User Property</strong>: <code>vault.dependencyHandling</code></td>
+    </tr>
+    <tr class="a">
+     <td><a href="#force"><code>&lt;force&gt;</code></a></td>
+     <td><code>Boolean</code></td>
+     <td><code>-</code></td>
+     <td>Force upload and install of content package. If set to: 
+      <ul>
+       <li><code>true</code>: Package is always installed, even if it was already uploaded before.</li>
+       <li><code>false</code>: Package is only installed if it was not already uploade before.</li>
+       <li>nothing (default): Force is applied to packages with the string "-SNAPSHOT" in it's filename.</li>
+      </ul><br><strong>User Property</strong>: <code>vault.force</code></td>
+    </tr>
+    <tr class="b">
+     <td><a href="#httpConnectTimeoutSec"><code>&lt;httpConnectTimeoutSec&gt;</code></a></td>
+     <td><code>int</code></td>
+     <td><code>-</code></td>
+     <td>HTTP connection timeout (in seconds).<br><strong>Default</strong>: <code>10</code><br><strong>User Property</strong>: <code>vault.httpConnectTimeoutSec</code></td>
+    </tr>
+    <tr class="a">
+     <td><a href="#httpSocketTimeout"><code>&lt;httpSocketTimeout&gt;</code></a></td>
+     <td><code>int</code></td>
+     <td><code>-</code></td>
+     <td>HTTP socket timeout (in seconds).<br><strong>Default</strong>: <code>60</code><br><strong>User Property</strong>: <code>vault.httpSocketTimeoutSec</code></td>
+    </tr>
+    <tr class="b">
+     <td><a href="#install"><code>&lt;install&gt;</code></a></td>
+     <td><code>boolean</code></td>
+     <td><code>-</code></td>
+     <td>Whether to install (unpack) the uploaded package automatically or not.<br><strong>Default</strong>: <code>true</code><br><strong>User Property</strong>: <code>vault.install</code></td>
+    </tr>
+    <tr class="a">
+     <td><a href="#oauth2AccessToken"><code>&lt;oauth2AccessToken&gt;</code></a></td>
+     <td><code>String</code></td>
+     <td><code>-</code></td>
+     <td>OAuth 2 access token to authenticate against the remote CRX system (package manager). If this is configured, username and password are ignored.<br><strong>User Property</strong>: <code>vault.oauth2AccessToken</code></td>
+    </tr>
+    <tr class="b">
+     <td><a href="#packageManagerInstallStatusURL"><code>&lt;packageManagerInstallStatusURL&gt;</code></a></td>
+     <td><code>String</code></td>
+     <td><code>-</code></td>
+     <td>Package Manager install status JSON URL. If an URL is configured the installation status of packages and embedded packages is checked before it is tried to upload and install a new package and after each upload. 
+      <p>If not all packages are installed the upload is delayed up to <code>packageManagerInstallStatusWaitLimit</code><!-- no javadoc sites associated --> seconds, every 5 seconds the installation status is checked anew.</p>
+      <p>Expected is an URL like: http://localhost:4502/crx/packmgr/installstatus.jsp</p>
+      <p>If the URL is not set it is derived from serviceURL. If set to "-" the status check is disabled.</p><br><strong>User Property</strong>: <code>vault.packageManagerInstallStatusURL</code></td>
+    </tr>
+    <tr class="a">
+     <td><a href="#packageManagerInstallStatusWaitLimit"><code>&lt;packageManagerInstallStatusWaitLimit&gt;</code></a></td>
+     <td><code>int</code></td>
+     <td><code>-</code></td>
+     <td>Number of seconds to wait as maximum for a positive package manager install status check. If this limit is reached and the package manager status is still not positive the install of the package proceeds anyway.<br><strong>Default</strong>: <code>360</code><br><strong>User Property</strong>: <code>vault.packageManagerInstallStatusWaitLimit</code></td>
+    </tr>
+    <tr class="b">
+     <td><a href="#packageManagerOutputLogLevel"><code>&lt;packageManagerOutputLogLevel&gt;</code></a></td>
+     <td><code>String</code></td>
+     <td><code>-</code></td>
+     <td>Log level to be used to log responses from package manager (which may get huge for large packages). Possible values are INFO (default) or DEBUG.<br><strong>Default</strong>: <code>INFO</code><br><strong>User Property</strong>: <code>vault.packageManagerOutputLogLevel</code></td>
+    </tr>
+    <tr class="a">
+     <td><a href="#password"><code>&lt;password&gt;</code></a></td>
+     <td><code>String</code></td>
+     <td><code>-</code></td>
+     <td>The password to authenticate against the remote CRX system (package manager).<br><strong>Default</strong>: <code>admin</code><br><strong>User Property</strong>: <code>vault.password</code></td>
+    </tr>
+    <tr class="b">
+     <td><a href="#recursive"><code>&lt;recursive&gt;</code></a></td>
+     <td><code>boolean</code></td>
+     <td><code>-</code></td>
+     <td>If set to true nested packages get installed as well.<br><strong>Default</strong>: <code>true</code><br><strong>User Property</strong>: <code>vault.recursive</code></td>
+    </tr>
+    <tr class="a">
+     <td><a href="#relaxedSSLCheck"><code>&lt;relaxedSSLCheck&gt;</code></a></td>
+     <td><code>boolean</code></td>
+     <td><code>-</code></td>
+     <td>If set to true also self-signed certificates are accepted.<br><strong>Default</strong>: <code>false</code><br><strong>User Property</strong>: <code>vault.relaxedSSLCheck</code></td>
+    </tr>
+    <tr class="b">
+     <td><a href="#replicate"><code>&lt;replicate&gt;</code></a></td>
+     <td><code>boolean</code></td>
+     <td><code>-</code></td>
+     <td>Replicate package(s) to publish instance after upload.<br><strong>User Property</strong>: <code>vault.replicatePackage</code></td>
+    </tr>
+    <tr class="a">
+     <td><a href="#retryCount"><code>&lt;retryCount&gt;</code></a></td>
+     <td><code>int</code></td>
+     <td><code>-</code></td>
+     <td>Number of times to retry upload and install via CRX HTTP interface if it fails.<br><strong>Default</strong>: <code>24</code><br><strong>User Property</strong>: <code>vault.retryCount</code></td>
+    </tr>
+    <tr class="b">
+     <td><a href="#retryDelay"><code>&lt;retryDelay&gt;</code></a></td>
+     <td><code>int</code></td>
+     <td><code>-</code></td>
+     <td>Number of seconds between retry attempts.<br><strong>Default</strong>: <code>5</code><br><strong>User Property</strong>: <code>vault.retryDelay</code></td>
+    </tr>
+    <tr class="a">
+     <td><a href="#skip"><code>&lt;skip&gt;</code></a></td>
+     <td><code>boolean</code></td>
+     <td><code>-</code></td>
+     <td>Set this to "true" to skip installing packages to CRX although configured in the POM.<br><strong>Default</strong>: <code>false</code><br><strong>User Property</strong>: <code>vault.skip</code></td>
+    </tr>
+    <tr class="b">
+     <td><a href="#systemReadyURL"><code>&lt;systemReadyURL&gt;</code></a></td>
+     <td><code>String</code></td>
+     <td><code>-</code></td>
+     <td>System ready JSON URL. If an URL is configured the systemready status of the target instance is checked after installing finishing the upload. This works only for AEMaaCS SDK instances. 
+      <p>Expected is an URL like: http://localhost:4502/systemready.json</p>
+      <p>If the URL is not set it is derived from serviceURL. If set to "-" the status check is disabled.</p><br><strong>User Property</strong>: <code>vault.systemReadyURL</code></td>
+    </tr>
+    <tr class="a">
+     <td><a href="#systemReadyWaitLimitSec"><code>&lt;systemReadyWaitLimitSec&gt;</code></a></td>
+     <td><code>int</code></td>
+     <td><code>-</code></td>
+     <td>Number of seconds to wait as maximum for a positive system ready check. If this limit is reached and the system ready is still not positive the install of the package proceeds anyway.<br><strong>Default</strong>: <code>30</code><br><strong>User Property</strong>: <code>vault.systemReadyWaitLimitSec</code></td>
+    </tr>
+    <tr class="b">
+     <td><a href="#userId"><code>&lt;userId&gt;</code></a></td>
+     <td><code>String</code></td>
+     <td><code>-</code></td>
+     <td>The user name to authenticate as against the remote CRX system (package manager).<br><strong>Default</strong>: <code>admin</code><br><strong>User Property</strong>: <code>vault.userId</code></td>
+    </tr>
+   </tbody>
+  </table>
+ </section>
+ <section>
+  <a id="Parameter_Details"></a>
+  <h2 id="parameter_details">Parameter Details</h2><a id="bundleStatusBlacklistBundleNames"></a>
+  <section>
+   <a id="a.3CbundleStatusBlacklistBundleNames.3E"></a>
+   <h3 id="bundlestatusblacklistbundlenames">&lt;bundleStatusBlacklistBundleNames&gt;</h3>
+   <div>
+    Patterns for symbolic names of bundles that are expected to be not present in bundle list. If any of these bundles are found in the bundle list, this system is assumed as not ready for installing further packages because a previous installation (e.g. of AEM service pack) is still in progress.
+   </div>
+   <ul>
+    <li><strong>Type</strong>: <code>java.lang.String[]</code></li>
+    <li><strong>Required</strong>: <code>No</code></li>
+    <li><strong>User Property</strong>: <code>vault.bundleStatusBlacklistBundleNames</code></li>
+    <li><strong>Default</strong>: <code>^updater\.aem.*$</code></li>
+   </ul>
+   <hr>
+  </section><a id="bundleStatusURL"></a>
+  <section>
+   <a id="a.3CbundleStatusURL.3E"></a>
+   <h3 id="bundlestatusurl">&lt;bundleStatusURL&gt;</h3>
+   <div>
+    Bundle status JSON URL. If an URL is configured the activation status of all bundles in the system is checked before it is tried to upload and install a new package and after each upload. 
+    <p>If not all bundles are activated the upload is delayed up to <code>bundleStatusWaitLimit</code><!-- no javadoc sites associated --> seconds, every 5 seconds the activation status is checked anew.</p>
+    <p>Expected is an URL like: http://localhost:4502/system/console/bundles/.json</p>
+    <p>If the URL is not set it is derived from serviceURL. If set to "-" the status check is disabled.</p>
+   </div>
+   <ul>
+    <li><strong>Type</strong>: <code>java.lang.String</code></li>
+    <li><strong>Required</strong>: <code>No</code></li>
+    <li><strong>User Property</strong>: <code>vault.bundleStatusURL</code></li>
+   </ul>
+   <hr>
+  </section><a id="bundleStatusWaitLimit"></a>
+  <section>
+   <a id="a.3CbundleStatusWaitLimit.3E"></a>
+   <h3 id="bundlestatuswaitlimit">&lt;bundleStatusWaitLimit&gt;</h3>
+   <div>
+    Number of seconds to wait as maximum for a positive bundle status check. If this limit is reached and the bundle status is still not positive the install of the package proceeds anyway.
+   </div>
+   <ul>
+    <li><strong>Type</strong>: <code>int</code></li>
+    <li><strong>Required</strong>: <code>No</code></li>
+    <li><strong>User Property</strong>: <code>vault.bundleStatusWaitLimit</code></li>
+    <li><strong>Default</strong>: <code>360</code></li>
+   </ul>
+   <hr>
+  </section><a id="bundleStatusWhitelistBundleNames"></a>
+  <section>
+   <a id="a.3CbundleStatusWhitelistBundleNames.3E"></a>
+   <h3 id="bundlestatuswhitelistbundlenames">&lt;bundleStatusWhitelistBundleNames&gt;</h3>
+   <div>
+    Patterns for symbolic names of bundles that are ignored in bundle list. The state of these bundles has no effect on the bundle status check.
+   </div>
+   <ul>
+    <li><strong>Type</strong>: <code>java.lang.String[]</code></li>
+    <li><strong>Required</strong>: <code>No</code></li>
+    <li><strong>User Property</strong>: <code>vault.bundleStatusWhitelistBundleNames</code></li>
+    <li><strong>Default</strong>: <code>^com\.day\.crx\.crxde-support$,^com\.adobe\.granite\.crx-explorer$,^com\.adobe\.granite\.crxde-lite$,^org\.apache\.sling\.jcr\.webdav$,^org\.apache\.sling\.jcr\.davex$</code></li>
+   </ul>
+   <hr>
+  </section><a id="consoleOauth2AccessToken"></a>
+  <section>
+   <a id="a.3CconsoleOauth2AccessToken.3E"></a>
+   <h3 id="consoleoauth2accesstoken">&lt;consoleOauth2AccessToken&gt;</h3>
+   <div>
+    OAuth 2 access token to authenticate against the remote CRX system (Felix console). If this is configured, username and password are ignored. Defaults to value from <code>authenticationBearerToken</code>.
+   </div>
+   <ul>
+    <li><strong>Type</strong>: <code>java.lang.String</code></li>
+    <li><strong>Required</strong>: <code>No</code></li>
+    <li><strong>User Property</strong>: <code>console.consoleOauth2AccessToken</code></li>
+   </ul>
+   <hr>
+  </section><a id="consolePassword"></a>
+  <section>
+   <a id="a.3CconsolePassword.3E"></a>
+   <h3 id="consolepassword">&lt;consolePassword&gt;</h3>
+   <div>
+    The password to authenticate against the remote CRX system (Felix console). Defaults to the value from <code>password</code>.
+   </div>
+   <ul>
+    <li><strong>Type</strong>: <code>java.lang.String</code></li>
+    <li><strong>Required</strong>: <code>No</code></li>
+    <li><strong>User Property</strong>: <code>console.password</code></li>
+   </ul>
+   <hr>
+  </section><a id="consoleUserId"></a>
+  <section>
+   <a id="a.3CconsoleUserId.3E"></a>
+   <h3 id="consoleuserid">&lt;consoleUserId&gt;</h3>
+   <div>
+    The user name to authenticate as against the remote CRX system (Felix console). Defaults to the value from <code>userId</code>.
+   </div>
+   <ul>
+    <li><strong>Type</strong>: <code>java.lang.String</code></li>
+    <li><strong>Required</strong>: <code>No</code></li>
+    <li><strong>User Property</strong>: <code>console.userId</code></li>
+   </ul>
+   <hr>
+  </section><a id="delayAfterInstallSec"></a>
+  <section>
+   <a id="a.3CdelayAfterInstallSec.3E"></a>
+   <h3 id="delayafterinstallsec">&lt;delayAfterInstallSec&gt;</h3>
+   <div>
+    Delay further steps after package installation by this amount of seconds
+   </div>
+   <ul>
+    <li><strong>Type</strong>: <code>java.lang.Integer</code></li>
+    <li><strong>Required</strong>: <code>No</code></li>
+    <li><strong>User Property</strong>: <code>vault.delayAfterInstallSec</code></li>
+   </ul>
+   <hr>
+  </section><a id="dependencyHandling"></a>
+  <section>
+   <a id="a.3CdependencyHandling.3E"></a>
+   <h3 id="dependencyhandling">&lt;dependencyHandling&gt;</h3>
+   <div>
+    Defines how package dependencies are handled on package installation. Possible values: <code>IGNORE</code>, <code>BEST_EFFORT</code>, <code>REQUIRED</code>, <code>STRICT</code>. If not set, the package manager's default is used (<code>REQUIRED</code>). Only supported for CRX package manager.
+   </div>
+   <ul>
+    <li><strong>Type</strong>: <code>org.apache.jackrabbit.vault.packaging.DependencyHandling</code></li>
+    <li><strong>Required</strong>: <code>No</code></li>
+    <li><strong>User Property</strong>: <code>vault.dependencyHandling</code></li>
+   </ul>
+   <hr>
+  </section><a id="force"></a>
+  <section>
+   <a id="a.3Cforce.3E"></a>
+   <h3 id="force1">&lt;force&gt;</h3>
+   <div>
+    Force upload and install of content package. If set to: 
+    <ul>
+     <li><code>true</code>: Package is always installed, even if it was already uploaded before.</li>
+     <li><code>false</code>: Package is only installed if it was not already uploade before.</li>
+     <li>nothing (default): Force is applied to packages with the string "-SNAPSHOT" in it's filename.</li>
+    </ul>
+   </div>
+   <ul>
+    <li><strong>Type</strong>: <code>java.lang.Boolean</code></li>
+    <li><strong>Required</strong>: <code>No</code></li>
+    <li><strong>User Property</strong>: <code>vault.force</code></li>
+   </ul>
+   <hr>
+  </section><a id="httpConnectTimeoutSec"></a>
+  <section>
+   <a id="a.3ChttpConnectTimeoutSec.3E"></a>
+   <h3 id="httpconnecttimeoutsec">&lt;httpConnectTimeoutSec&gt;</h3>
+   <div>
+    HTTP connection timeout (in seconds).
+   </div>
+   <ul>
+    <li><strong>Type</strong>: <code>int</code></li>
+    <li><strong>Required</strong>: <code>No</code></li>
+    <li><strong>User Property</strong>: <code>vault.httpConnectTimeoutSec</code></li>
+    <li><strong>Default</strong>: <code>10</code></li>
+   </ul>
+   <hr>
+  </section><a id="httpSocketTimeout"></a>
+  <section>
+   <a id="a.3ChttpSocketTimeout.3E"></a>
+   <h3 id="httpsockettimeout">&lt;httpSocketTimeout&gt;</h3>
+   <div>
+    HTTP socket timeout (in seconds).
+   </div>
+   <ul>
+    <li><strong>Type</strong>: <code>int</code></li>
+    <li><strong>Required</strong>: <code>No</code></li>
+    <li><strong>User Property</strong>: <code>vault.httpSocketTimeoutSec</code></li>
+    <li><strong>Default</strong>: <code>60</code></li>
+   </ul>
+   <hr>
+  </section><a id="install"></a>
+  <section>
+   <a id="a.3Cinstall.3E"></a>
+   <h3 id="install1">&lt;install&gt;</h3>
+   <div>
+    Whether to install (unpack) the uploaded package automatically or not.
+   </div>
+   <ul>
+    <li><strong>Type</strong>: <code>boolean</code></li>
+    <li><strong>Required</strong>: <code>No</code></li>
+    <li><strong>User Property</strong>: <code>vault.install</code></li>
+    <li><strong>Default</strong>: <code>true</code></li>
+   </ul>
+   <hr>
+  </section><a id="nodeDirectory"></a>
+  <section>
+   <a id="a.3CnodeDirectory.3E"></a>
+   <h3 id="nodedirectory">&lt;nodeDirectory&gt;</h3>
+   <div>
+    Directory with the generated CONGA configuration containing the model.yaml.
+   </div>
+   <ul>
+    <li><strong>Type</strong>: <code>java.io.File</code></li>
+    <li><strong>Required</strong>: <code>Yes</code></li>
+    <li><strong>User Property</strong>: <code>conga.nodeDirectory</code></li>
+   </ul>
+   <hr>
+  </section><a id="oauth2AccessToken"></a>
+  <section>
+   <a id="a.3Coauth2AccessToken.3E"></a>
+   <h3 id="oauth2accesstoken">&lt;oauth2AccessToken&gt;</h3>
+   <div>
+    OAuth 2 access token to authenticate against the remote CRX system (package manager). If this is configured, username and password are ignored.
+   </div>
+   <ul>
+    <li><strong>Type</strong>: <code>java.lang.String</code></li>
+    <li><strong>Required</strong>: <code>No</code></li>
+    <li><strong>User Property</strong>: <code>vault.oauth2AccessToken</code></li>
+   </ul>
+   <hr>
+  </section><a id="packageManagerInstallStatusURL"></a>
+  <section>
+   <a id="a.3CpackageManagerInstallStatusURL.3E"></a>
+   <h3 id="packagemanagerinstallstatusurl">&lt;packageManagerInstallStatusURL&gt;</h3>
+   <div>
+    Package Manager install status JSON URL. If an URL is configured the installation status of packages and embedded packages is checked before it is tried to upload and install a new package and after each upload. 
+    <p>If not all packages are installed the upload is delayed up to <code>packageManagerInstallStatusWaitLimit</code><!-- no javadoc sites associated --> seconds, every 5 seconds the installation status is checked anew.</p>
+    <p>Expected is an URL like: http://localhost:4502/crx/packmgr/installstatus.jsp</p>
+    <p>If the URL is not set it is derived from serviceURL. If set to "-" the status check is disabled.</p>
+   </div>
+   <ul>
+    <li><strong>Type</strong>: <code>java.lang.String</code></li>
+    <li><strong>Required</strong>: <code>No</code></li>
+    <li><strong>User Property</strong>: <code>vault.packageManagerInstallStatusURL</code></li>
+   </ul>
+   <hr>
+  </section><a id="packageManagerInstallStatusWaitLimit"></a>
+  <section>
+   <a id="a.3CpackageManagerInstallStatusWaitLimit.3E"></a>
+   <h3 id="packagemanagerinstallstatuswaitlimit">&lt;packageManagerInstallStatusWaitLimit&gt;</h3>
+   <div>
+    Number of seconds to wait as maximum for a positive package manager install status check. If this limit is reached and the package manager status is still not positive the install of the package proceeds anyway.
+   </div>
+   <ul>
+    <li><strong>Type</strong>: <code>int</code></li>
+    <li><strong>Required</strong>: <code>No</code></li>
+    <li><strong>User Property</strong>: <code>vault.packageManagerInstallStatusWaitLimit</code></li>
+    <li><strong>Default</strong>: <code>360</code></li>
+   </ul>
+   <hr>
+  </section><a id="packageManagerOutputLogLevel"></a>
+  <section>
+   <a id="a.3CpackageManagerOutputLogLevel.3E"></a>
+   <h3 id="packagemanageroutputloglevel">&lt;packageManagerOutputLogLevel&gt;</h3>
+   <div>
+    Log level to be used to log responses from package manager (which may get huge for large packages). Possible values are INFO (default) or DEBUG.
+   </div>
+   <ul>
+    <li><strong>Type</strong>: <code>java.lang.String</code></li>
+    <li><strong>Required</strong>: <code>No</code></li>
+    <li><strong>User Property</strong>: <code>vault.packageManagerOutputLogLevel</code></li>
+    <li><strong>Default</strong>: <code>INFO</code></li>
+   </ul>
+   <hr>
+  </section><a id="password"></a>
+  <section>
+   <a id="a.3Cpassword.3E"></a>
+   <h3 id="password1">&lt;password&gt;</h3>
+   <div>
+    The password to authenticate against the remote CRX system (package manager).
+   </div>
+   <ul>
+    <li><strong>Type</strong>: <code>java.lang.String</code></li>
+    <li><strong>Required</strong>: <code>No</code></li>
+    <li><strong>User Property</strong>: <code>vault.password</code></li>
+    <li><strong>Default</strong>: <code>admin</code></li>
+   </ul>
+   <hr>
+  </section><a id="recursive"></a>
+  <section>
+   <a id="a.3Crecursive.3E"></a>
+   <h3 id="recursive1">&lt;recursive&gt;</h3>
+   <div>
+    If set to true nested packages get installed as well.
+   </div>
+   <ul>
+    <li><strong>Type</strong>: <code>boolean</code></li>
+    <li><strong>Required</strong>: <code>No</code></li>
+    <li><strong>User Property</strong>: <code>vault.recursive</code></li>
+    <li><strong>Default</strong>: <code>true</code></li>
+   </ul>
+   <hr>
+  </section><a id="relaxedSSLCheck"></a>
+  <section>
+   <a id="a.3CrelaxedSSLCheck.3E"></a>
+   <h3 id="relaxedsslcheck">&lt;relaxedSSLCheck&gt;</h3>
+   <div>
+    If set to true also self-signed certificates are accepted.
+   </div>
+   <ul>
+    <li><strong>Type</strong>: <code>boolean</code></li>
+    <li><strong>Required</strong>: <code>No</code></li>
+    <li><strong>User Property</strong>: <code>vault.relaxedSSLCheck</code></li>
+    <li><strong>Default</strong>: <code>false</code></li>
+   </ul>
+   <hr>
+  </section><a id="replicate"></a>
+  <section>
+   <a id="a.3Creplicate.3E"></a>
+   <h3 id="replicate1">&lt;replicate&gt;</h3>
+   <div>
+    Replicate package(s) to publish instance after upload.
+   </div>
+   <ul>
+    <li><strong>Type</strong>: <code>boolean</code></li>
+    <li><strong>Required</strong>: <code>No</code></li>
+    <li><strong>User Property</strong>: <code>vault.replicatePackage</code></li>
+   </ul>
+   <hr>
+  </section><a id="retryCount"></a>
+  <section>
+   <a id="a.3CretryCount.3E"></a>
+   <h3 id="retrycount">&lt;retryCount&gt;</h3>
+   <div>
+    Number of times to retry upload and install via CRX HTTP interface if it fails.
+   </div>
+   <ul>
+    <li><strong>Type</strong>: <code>int</code></li>
+    <li><strong>Required</strong>: <code>No</code></li>
+    <li><strong>User Property</strong>: <code>vault.retryCount</code></li>
+    <li><strong>Default</strong>: <code>24</code></li>
+   </ul>
+   <hr>
+  </section><a id="retryDelay"></a>
+  <section>
+   <a id="a.3CretryDelay.3E"></a>
+   <h3 id="retrydelay">&lt;retryDelay&gt;</h3>
+   <div>
+    Number of seconds between retry attempts.
+   </div>
+   <ul>
+    <li><strong>Type</strong>: <code>int</code></li>
+    <li><strong>Required</strong>: <code>No</code></li>
+    <li><strong>User Property</strong>: <code>vault.retryDelay</code></li>
+    <li><strong>Default</strong>: <code>5</code></li>
+   </ul>
+   <hr>
+  </section><a id="serviceURL"></a>
+  <section>
+   <a id="a.3CserviceURL.3E"></a>
+   <h3 id="serviceurl">&lt;serviceURL&gt;</h3>
+   <div>
+    The URL of the HTTP service API of the CRX package manager. 
+    <p>See <a href="http://dev.day.com/docs/en/crx/current/how_to/package_manager.html#Managing%20Packages%20on%20the%20Command%20Line">CRX HTTP service Interface</a> for details on this interface.</p>
+   </div>
+   <ul>
+    <li><strong>Type</strong>: <code>java.lang.String</code></li>
+    <li><strong>Required</strong>: <code>Yes</code></li>
+    <li><strong>User Property</strong>: <code>vault.serviceURL</code></li>
+    <li><strong>Default</strong>: <code>http://localhost:4502/crx/packmgr/service</code></li>
+   </ul>
+   <hr>
+  </section><a id="skip"></a>
+  <section>
+   <a id="a.3Cskip.3E"></a>
+   <h3 id="skip1">&lt;skip&gt;</h3>
+   <div>
+    Set this to "true" to skip installing packages to CRX although configured in the POM.
+   </div>
+   <ul>
+    <li><strong>Type</strong>: <code>boolean</code></li>
+    <li><strong>Required</strong>: <code>No</code></li>
+    <li><strong>User Property</strong>: <code>vault.skip</code></li>
+    <li><strong>Default</strong>: <code>false</code></li>
+   </ul>
+   <hr>
+  </section><a id="slingPluginVersion"></a>
+  <section>
+   <a id="a.3CslingPluginVersion.3E"></a>
+   <h3 id="slingpluginversion">&lt;slingPluginVersion&gt;</h3>
+   <div>
+    Version of Sling plugin
+   </div>
+   <ul>
+    <li><strong>Type</strong>: <code>java.lang.String</code></li>
+    <li><strong>Required</strong>: <code>Yes</code></li>
+    <li><strong>User Property</strong>: <code>sling.plugin.version</code></li>
+    <li><strong>Default</strong>: <code>2.4.2</code></li>
+   </ul>
+   <hr>
+  </section><a id="systemReadyURL"></a>
+  <section>
+   <a id="a.3CsystemReadyURL.3E"></a>
+   <h3 id="systemreadyurl">&lt;systemReadyURL&gt;</h3>
+   <div>
+    System ready JSON URL. If an URL is configured the systemready status of the target instance is checked after installing finishing the upload. This works only for AEMaaCS SDK instances. 
+    <p>Expected is an URL like: http://localhost:4502/systemready.json</p>
+    <p>If the URL is not set it is derived from serviceURL. If set to "-" the status check is disabled.</p>
+   </div>
+   <ul>
+    <li><strong>Type</strong>: <code>java.lang.String</code></li>
+    <li><strong>Required</strong>: <code>No</code></li>
+    <li><strong>User Property</strong>: <code>vault.systemReadyURL</code></li>
+   </ul>
+   <hr>
+  </section><a id="systemReadyWaitLimitSec"></a>
+  <section>
+   <a id="a.3CsystemReadyWaitLimitSec.3E"></a>
+   <h3 id="systemreadywaitlimitsec">&lt;systemReadyWaitLimitSec&gt;</h3>
+   <div>
+    Number of seconds to wait as maximum for a positive system ready check. If this limit is reached and the system ready is still not positive the install of the package proceeds anyway.
+   </div>
+   <ul>
+    <li><strong>Type</strong>: <code>int</code></li>
+    <li><strong>Required</strong>: <code>No</code></li>
+    <li><strong>User Property</strong>: <code>vault.systemReadyWaitLimitSec</code></li>
+    <li><strong>Default</strong>: <code>30</code></li>
+   </ul>
+   <hr>
+  </section><a id="userId"></a>
+  <section>
+   <a id="a.3CuserId.3E"></a>
+   <h3 id="userid">&lt;userId&gt;</h3>
+   <div>
+    The user name to authenticate as against the remote CRX system (package manager).
+   </div>
+   <ul>
+    <li><strong>Type</strong>: <code>java.lang.String</code></li>
+    <li><strong>Required</strong>: <code>No</code></li>
+    <li><strong>User Property</strong>: <code>vault.userId</code></li>
+    <li><strong>Default</strong>: <code>admin</code></li>
+   </ul>
+  </section>
+ </section>
+</section>
+      </div>
+    </div>
+    <div class="span4">
+      <div id="toc-sidebar">
+        <div class="well">
+          <ul class="nav nav-list">
+            <li class="nav-header">Table of Contents</li>
+    <li class="dropdown"><a href="#conga-aempackage-install" title="conga-aem:package-install">conga-aem:package-install <b class="caret"></b></a>
+      <ul class="nav nav-list">
+    <li><a href="#required_parameters" title="Required Parameters">Required Parameters</a>
+    <li><a href="#optional_parameters" title="Optional Parameters">Optional Parameters</a>
+    <li class="dropdown"><a href="#parameter_details" title="Parameter Details">Parameter Details <b class="caret"></b></a>
+      <ul class="nav nav-list">
+    <li><a href="#bundlestatusblacklistbundlenames" title="<bundleStatusBlacklistBundleNames>"><bundleStatusBlacklistBundleNames></a>
+    <li><a href="#bundlestatusurl" title="<bundleStatusURL>"><bundleStatusURL></a>
+    <li><a href="#bundlestatuswaitlimit" title="<bundleStatusWaitLimit>"><bundleStatusWaitLimit></a>
+    <li><a href="#bundlestatuswhitelistbundlenames" title="<bundleStatusWhitelistBundleNames>"><bundleStatusWhitelistBundleNames></a>
+    <li><a href="#consoleoauth2accesstoken" title="<consoleOauth2AccessToken>"><consoleOauth2AccessToken></a>
+    <li><a href="#consolepassword" title="<consolePassword>"><consolePassword></a>
+    <li><a href="#consoleuserid" title="<consoleUserId>"><consoleUserId></a>
+    <li><a href="#delayafterinstallsec" title="<delayAfterInstallSec>"><delayAfterInstallSec></a>
+    <li><a href="#dependencyhandling" title="<dependencyHandling>"><dependencyHandling></a>
+    <li><a href="#force1" title="<force>"><force></a>
+    <li><a href="#httpconnecttimeoutsec" title="<httpConnectTimeoutSec>"><httpConnectTimeoutSec></a>
+    <li><a href="#httpsockettimeout" title="<httpSocketTimeout>"><httpSocketTimeout></a>
+    <li><a href="#install1" title="<install>"><install></a>
+    <li><a href="#nodedirectory" title="<nodeDirectory>"><nodeDirectory></a>
+    <li><a href="#oauth2accesstoken" title="<oauth2AccessToken>"><oauth2AccessToken></a>
+    <li><a href="#packagemanagerinstallstatusurl" title="<packageManagerInstallStatusURL>"><packageManagerInstallStatusURL></a>
+    <li><a href="#packagemanagerinstallstatuswaitlimit" title="<packageManagerInstallStatusWaitLimit>"><packageManagerInstallStatusWaitLimit></a>
+    <li><a href="#packagemanageroutputloglevel" title="<packageManagerOutputLogLevel>"><packageManagerOutputLogLevel></a>
+    <li><a href="#password1" title="<password>"><password></a>
+    <li><a href="#recursive1" title="<recursive>"><recursive></a>
+    <li><a href="#relaxedsslcheck" title="<relaxedSSLCheck>"><relaxedSSLCheck></a>
+    <li><a href="#replicate1" title="<replicate>"><replicate></a>
+    <li><a href="#retrycount" title="<retryCount>"><retryCount></a>
+    <li><a href="#retrydelay" title="<retryDelay>"><retryDelay></a>
+    <li><a href="#serviceurl" title="<serviceURL>"><serviceURL></a>
+    <li><a href="#skip1" title="<skip>"><skip></a>
+    <li><a href="#slingpluginversion" title="<slingPluginVersion>"><slingPluginVersion></a>
+    <li><a href="#systemreadyurl" title="<systemReadyURL>"><systemReadyURL></a>
+    <li><a href="#systemreadywaitlimitsec" title="<systemReadyWaitLimitSec>"><systemReadyWaitLimitSec></a>
+    <li><a href="#userid" title="<userId>"><userId></a>
+        <li class="divider"></li>
+      </ul>
+    </li>
+      </ul>
+    </li>
+          </ul>
+        </div>
       </div>
     </div>
   </div>
@@ -153,110 +826,79 @@ $bodyWithHeader
   <footer class="well">
     <div class="container">
       <div class="row">
-        <div class="span9 bottom-nav">
+        <div class="span2 bottom-nav">
           <ul class="nav nav-list">
             <li class="nav-header">Main</li>
-            <li class="active">
-              <a href="#" title="Home">Home</a>
+            <li >
+              <a href="../../../../" title="Home">Home</a>
             </li>
-            <li class="active">
-              <a href="#" title="Platforms">Platforms</a>
+            <li >
+              <a href="../../../../platforms.html" title="Platforms">Platforms</a>
             </li>
-            <li class="active">
-              <a href="#" title="Maven Repositories">Maven Repositories</a>
+            <li >
+              <a href="../../../../maven.html" title="Maven Repositories">Maven Repositories</a>
             </li>
-            <li class="active">
-              <a href="#" title="GitHub project">GitHub project</a>
+            <li >
+              <a href="http://github.com/wcm-io-devops" title="GitHub project" class="externalLink">GitHub project</a>
             </li>
-            <li class="active">
-              <a href="#" title="Subprojects">Subprojects</a>
+            <li >
+              <a href="https://wcm.io/subprojects.html" title="Subprojects" class="externalLink">Subprojects</a>
             </li>
-            <li class="active">
-              <a href="#" title="License">License</a>
+            <li >
+              <a href="http://www.apache.org/licenses/LICENSE-2.0.txt" title="License" class="externalLink">License</a>
             </li>
-            <li class="active">
-              <a href="#" title="Commercial Support">Commercial Support</a>
+            <li >
+              <a href="https://wcm.io/commercial-support.html" title="Commercial Support" class="externalLink">Commercial Support</a>
             </li>
-            <li class="active">
-              <a href="#" title="Imprint">Imprint</a>
+            <li >
+              <a href="https://diva-e.com/en/imprint/" title="Imprint" class="externalLink">Imprint</a>
             </li>
-            <li class="active">
-              <a href="#" title="Privacy Policy">Privacy Policy</a>
-            </li>
-            <li class="nav-header">Categories</li>
-            <li class="active">
-              <a href="#" title="CONGA - CONfiguration GenerAtor">CONGA - CONfiguration GenerAtor</a>
-            </li>
-            <li class="nav-header">Contribute</li>
-            <li class="active">
-              <a href="#" title="Contribute">Contribute</a>
-            </li>
-            <li class="active">
-              <a href="#" title="Issues">Issues</a>
-            </li>
-            <li class="active">
-              <a href="#" title="Wiki">Wiki</a>
-            </li>
-            <li class="active">
-              <a href="#" title="Mailing Lists">Mailing Lists</a>
-            </li>
-            <li class="active">
-              <a href="#" title="Fork on GitHub">Fork on GitHub</a>
-            </li>
-            <li class="nav-header">Maven documentation</li>
-            <li class="active">
-              <a href="#" title="Project Information">Project Information <i class="icon-chevron-down"></i></a>
-              <ul class="nav nav-list">
-            <li class="active">
-              <a href="#" title="About">About</a>
-            </li>
-            <li class="active">
-              <a href="#" title="Dependencies">Dependencies</a>
-            </li>
-            <li class="active">
-              <a href="#" title="Source Code Management">Source Code Management</a>
-            </li>
-            <li class="active">
-              <a href="#" title="Licenses">Licenses</a>
-            </li>
-            <li class="active">
-              <a href="#" title="Summary">Summary</a>
-            </li>
-              </ul>
-            </li>
-            <li class="active">
-              <a href="#" title="Project Reports">Project Reports <i class="icon-chevron-down"></i></a>
-              <ul class="nav nav-list">
-            <li class="active">
-              <a href="#" title="Javadoc">Javadoc</a>
-            </li>
-            <li class="active">
-              <a href="#" title="Source Xref">Source Xref</a>
-            </li>
-            <li class="active">
-              <a href="#" title="Checkstyle">Checkstyle</a>
-            </li>
-            <li class="active">
-              <a href="#" title="PMD">PMD</a>
-            </li>
-            <li class="active">
-              <a href="#" title="CPD">CPD</a>
-            </li>
-            <li class="active">
-              <a href="#" title="Tag List">Tag List</a>
-            </li>
-            <li class="active">
-              <a href="#" title="SpotBugs">SpotBugs</a>
-            </li>
-            <li class="active">
-              <a href="#" title="JaCoCo">JaCoCo</a>
-            </li>
-            <li class="active">
-              <a href="#" title="Plugin Details">Plugin Details</a>
-            </li>
-              </ul>
+            <li >
+              <a href="https://wcm.io/privacy.html" title="Privacy Policy" class="externalLink">Privacy Policy</a>
             </li>
           </ul>
+        </div>
+        <div class="span2 bottom-nav">
+          <ul class="nav nav-list">
+            <li class="nav-header">Categories</li>
+            <li >
+              <a href="../../../../conga/" title="CONGA - CONfiguration GenerAtor">CONGA - CONfiguration GenerAtor</a>
+            </li>
+          </ul>
+        </div>
+        <div class="span2 bottom-nav">
+          <ul class="nav nav-list">
+            <li class="nav-header">Contribute</li>
+            <li >
+              <a href="https://wcm.io/contribute.html" title="Contribute" class="externalLink">Contribute</a>
+            </li>
+            <li >
+              <a href="https://github.com/wcm-io-devops" title="Issues" class="externalLink">Issues</a>
+            </li>
+            <li >
+              <a href="https://wcm-io.atlassian.net/wiki/" title="Wiki" class="externalLink">Wiki</a>
+            </li>
+            <li >
+              <a href="https://wcm.io/mailing-lists.html" title="Mailing Lists" class="externalLink">Mailing Lists</a>
+            </li>
+            <li >
+              <a href="http://github.com/wcm-io-devops" title="Fork on GitHub" class="externalLink">Fork on GitHub</a>
+            </li>
+          </ul>
+        </div>
+        <div class="span3 bottom-nav">
+          <ul class="nav nav-list">
+            <li class="nav-header">Maven documentation</li>
+            <li >
+              <a href="project-info.html" title="Project Information">Project Information <i class="icon-chevron-right"></i></a>
+            </li>
+            <li >
+              <a href="project-reports.html" title="Project Reports">Project Reports <i class="icon-chevron-right"></i></a>
+            </li>
+          </ul>
+        </div>
+        <div class="span3 bottom-description">
+          <blockquote>wcm.io DevOps is an Open Source project which provides tools for configuration management and deployment.</blockquote>
         </div>
       </div>
     </div>
@@ -267,24 +909,23 @@ $bodyWithHeader
       <div class="span12">
         <p class="pull-right"><a href="#body">Back to top</a></p>
         <p class="copyright">Copyright &copy;2015-2026 <a href="https://devops.wcm.io">wcm.io DevOps</a>. All Rights Reserved.</p>
-        <p class="version-date"><span class="projectVersion">Version: 2.25.1-SNAPSHOT. </span><span class="publishDate">Last Published: 1980-02-01. </span></p>
-        <p><a href="https://github.com/andriusvelykis/reflow-maven-skin" title="Reflow Maven skin">Reflow Maven skin</a> by <a href="http://andrius.velykis.lt" target="_blank" title="Andrius Velykis">Andrius Velykis</a>.</p>
+        <p class="version-date"><span class="projectVersion">Version: 2.25.1-SNAPSHOT. </span><span class="publishDate">Last Published: 2026-12-08. </span></p>
       </div>
     </div>
   </div>
 
   <!-- JavaScript
   ================================================== -->
-  <script src="./js/jquery.min.js"></script>
-  <script src="./js/bootstrap.min.js"></script>
-  <script src="./js/lightbox.min.js"></script>
-  <script src="./js/reflow-scroll.js"></script>
-  <script src="./js/json5.min.js"></script>
-  <script src="./js/reflow-json-jcr-convert.js"></script>
-  <script src="./js/highlight.min.js"></script>
+  <script src="https://devops.wcm.io/js/jquery.min.js"></script>
+  <script src="https://devops.wcm.io/js/bootstrap.min.js"></script>
+  <script src="https://devops.wcm.io/js/lightbox.min.js"></script>
+  <script src="https://devops.wcm.io/js/reflow-scroll.js"></script>
+  <script src="https://devops.wcm.io/js/json5.min.js"></script>
+  <script src="https://devops.wcm.io/js/reflow-json-jcr-convert.js"></script>
+  <script src="https://devops.wcm.io/js/highlight.min.js"></script>
 
 
-  <script src="./js/reflow-skin.js"></script>
+  <script src="https://devops.wcm.io/js/reflow-skin.js"></script>
 
   </body>
 </html>
